@@ -603,8 +603,8 @@
         <article class="win">
           <span class="saas-state">CHECKPOINTED · ~90%</span>
           <div class="big">242,591 <small>hash-checked</small></div>
-          <h3>Byte-for-byte integrity, kill-proof</h3>
-          <p>SHA-256 scanning checkpointed per file, so an Android background kill loses no progress and the scan resumes where it stopped. The remaining ~10% is stated, not rounded away — the same discipline the audit product sells.</p>
+          <h3>Byte-for-byte integrity, checkpointed</h3>
+          <p>SHA-256 scanning checkpointed per file, so after an Android background kill the scan resumes from its last checkpoint instead of starting over. The remaining ~10% is stated, not rounded away — the same discipline the audit product sells.</p>
           <div class="go"><a href="#demo">RUN THE TRIAGE →</a></div>
         </article>
 
@@ -627,7 +627,7 @@
         <article class="win">
           <span class="saas-state">BUILT · GOVERNANCE</span>
           <div class="big">CGC <small>4 types</small></div>
-          <h3>Nothing skips the gate</h3>
+          <h3>Gate before promotion, by design</h3>
           <p>Creator proposes, Governor permits, Critic tests, Coordinator routes — over owner-approval gates, a read-only audit mesh, idempotent restarts, and external and financial execution kept <strong>off</strong> until the owner turns it on deliberately. An R&amp;D loop, with no benchmark scores claimed.</p>
           <div class="go"><a href="#cgc">THE FOUR TYPES →</a></div>
         </article>
@@ -842,7 +842,7 @@
         </div>
         <div class="ledger" style="margin-top:20px" aria-label="Evidence index">
           <div class="ledger-row"><h3>269,235 files · 15.03 GB</h3><p>Complete metadata scan of the raw live Termux tree, Dec 12, 2026: 68,655 directories, 1,025 top-level entries, 30,984 scripts, 466 databases, 5.33 GB fractal colony tree. <strong>Not</strong> lines of original code: duplicates, snapshots, caches, tooling, and dependencies are not yet excluded, and the scan is self-measured, not third-party audited.</p><span class="state">SCANNED</span></div>
-          <div class="ledger-row"><h3>242,591 hash-checked</h3><p>Byte-for-byte SHA-256 scan, checkpointed per file so an Android kill loses no progress. <strong>~90% complete</strong>; the remaining ~10% is stated, not rounded away.</p><span class="state">CHECKPOINTED</span></div>
+          <div class="ledger-row"><h3>242,591 hash-checked</h3><p>Byte-for-byte SHA-256 scan, checkpointed per file so it resumes from its last checkpoint after an Android kill. <strong>~90% complete</strong>; the remaining ~10% is stated, not rounded away.</p><span class="state">CHECKPOINTED</span></div>
           <div class="ledger-row"><h3>9 / 9 services</h3><p>Local health checks on ports 8000 and 8011–8018, all returning 200 on Dec 12, 2026. That proves the services responded then — not full functional correctness, security, load capacity, or 24/7 availability. No public repository or third-party audit is claimed.</p><span class="state">HEALTH-CHECKED</span></div>
           <div class="ledger-row"><h3>5,000 · 567 · 1,003</h3><p>5,000 Marketplace <strong>catalog entries</strong> — a round catalog total, not 5,000 independently tested, unique, or sellable products; 567 agent <strong>records</strong> across 8 workstreams, not live processes or deployed agents; 1,003 researched targets, not contacts who agreed to anything.</p><span class="state">CATALOGUED</span></div>
           <div class="ledger-row"><h3>20 GB external archive</h3><p>Owner-reported external hard drive, inventory pending. It appears only in the ~35 GB combined total and in <strong>no scanned count</strong> on this page.</p><span class="state pending">OWNER-REPORTED</span></div>
@@ -964,7 +964,7 @@
       <div class="sketch-board cgc-loop" aria-label="CGC research and development loop">
         <div class="sketch-head" style="margin-bottom:0;border-bottom:0;padding-bottom:0">
           <h3>Research &amp; development loop</h3>
-          <p>Nothing skips the gate</p>
+          <p>Gate before promotion, by design</p>
         </div>
         <div class="sketch-flow">
           <span>CREATOR PROPOSES</span><i>→</i><span>GOVERNOR PERMITS</span><i>→</i><span>CRITIC TESTS</span><i>→</i><span>COORDINATOR ROUTES</span><i>→</i><span class="hot">FEEDBACK TO ESTATE</span>
@@ -1014,7 +1014,7 @@
         <div class="ledger-row"><h3>Solo capacity</h3><p>One operator limits delivery volume. Pilots are therefore fixed-scope and taken a few at a time; $50k adds tooling and operator time, $100k adds contract capacity.</p><span class="state">SCOPED</span></div>
         <div class="ledger-row"><h3>Code provenance</h3><p>AI-assisted, mixed-provenance code cannot be licensed as one clean block. Only scoped subsets pass secrets, rights, and provenance checks — slower, and the reason buyers can trust the package.</p><span class="state">GATED</span></div>
         <div class="ledger-row"><h3>Buyer trust</h3><p>Some code buyers require human-written, team-produced code with pull-request history; AES will not pretend to be that. The routes pursued are audits, research, agencies, and buyers whose criteria fit a solo estate.</p><span class="state">DISCLOSED</span></div>
-        <div class="ledger-row"><h3>No revenue yet</h3><p>Replies and a booked meeting are not sales. If funding does not come, the estate still runs, outreach still continues, and the pilots stay for sale — slower, on the phone, as it was built.</p><span class="state pending">$0 TODAY</span></div>
+        <div class="ledger-row"><h3>No revenue yet</h3><p>Replies and a booked meeting are not sales. If funding does not come, the estate work and outreach continue and the pilot offers remain drafted at proposed prices until Robert sets final pricing — slower, on the phone, as it was built.</p><span class="state pending">$0 TODAY</span></div>
       </div>
 
       <div class="faq">
@@ -1043,7 +1043,7 @@
           <h2>How do you build 15.03 GB of software <em>on a phone?</em></h2>
         </div>
         <p class="lede" style="margin-bottom:16px">I'm Robert Bevell, independent owner and operator. The AES / AIROGREEDS / MythOS estate was built in Termux on an Android phone — AI-assisted, solo-directed, through background kills, storage that hit 98% full, and every constraint a phone can throw at a 15.03 GB live estate. Another 20 GB lives on an external hard drive — owner-reported, inventory pending — bringing the combined estate to ~35 GB.</p>
-        <p class="lede">The constraints became the engineering: checkpointed scans that resume after a kill, idempotent restarts, owner-approval gates, read-only audits, dashboards that report real counts instead of demo data. Recursion wasn't a style choice. It was survival. If it runs here, it will run anywhere.</p>
+        <p class="lede">The constraints became the engineering: checkpointed scans that resume after a kill, idempotent restarts, owner-approval gates, read-only audits, dashboards that report real counts instead of demo data. Recursion wasn't a style choice. It was survival. Portability beyond this phone is a funded milestone to test, not a claim made today.</p>
         <div class="ctas"><a class="btn ghost" href="https://www.linkedin.com/in/robert-bevell-a5718a456/" target="_blank" rel="noopener">Robert on LinkedIn</a></div>
         <div class="honest">
           <h3>The honest status</h3>
@@ -1097,7 +1097,7 @@
               <article><h4><span>01</span>Constraint became the engineering</h4><p>Android background kills and a phone that hit 98% full forced checkpointed scans, an idempotent restart for all nine services, and dashboards that report real counts.</p></article>
               <article><h4><span>02</span>The same pattern at every scale</h4><p>Owner, command centres, services, scripts, and databases repeat one rule: measure, learn, improve, preserve — then begin the next cycle.</p></article>
               <article><h4><span>03</span>Continuity is built in</h4><p>Fractal Genome snapshots and manifests, a Shard restart path, and Chord relationships and lineage are designed so the colony can be reconstructed after a kill.</p></article>
-              <article><h4><span>04</span>Evidence before promotion</h4><p>Assets are scored, eligibility is checked, services are probed read-only, and offers stay approval-gated. Unproven capability does not enter the live colony.</p></article>
+              <article><h4><span>04</span>Evidence before promotion</h4><p>Assets are scored, eligibility is checked, services are probed read-only, and offers stay approval-gated. Promotion is designed to require evidence first; that gate has not been independently audited.</p></article>
               <article><h4><span>05</span>Built end to end, not just catalogued</h4><p>Command, marketplace, monitoring, and five commercial stages run from records and qualification through revenue ops, audit, and launch and delivery.</p></article>
             </div>
           </div>
@@ -1437,7 +1437,7 @@
       <div class="head">
         <span class="coord">CONTROLLED PROMOTION · FOR CUSTOMERS</span>
         <h2>Start with a sample. <em>Then one fixed-scope pilot.</em></h2>
-        <p class="lede">The colony promotes nothing unproven — and neither should you. The $349 / $495 / $750 below are proposed founding-pilot prices; final pricing is Robert's decision before submission — not live, approved, or settled fixed prices. These pilots have not sold yet, so there are no crossed-out “was” prices. Scope, access, confidentiality, turnaround, and payment terms are agreed in writing before work; nothing is charged on this page. One operator, so pilots are taken a few at a time.</p>
+        <p class="lede">The colony is designed to promote nothing unproven — and neither should you. The $349 / $495 / $750 below are proposed founding-pilot prices; final pricing is Robert's decision before submission — not live, approved, or settled fixed prices. These pilots have not sold yet, so there are no crossed-out “was” prices. Scope, access, confidentiality, turnaround, and payment terms are agreed in writing before work; nothing is charged on this page. One operator, so pilots are taken a few at a time.</p>
       </div>
       <div class="grid cols3">
         <article class="card">
