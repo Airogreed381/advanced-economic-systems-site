@@ -769,7 +769,7 @@
               <button class="btn ghost" id="copyAudit" type="button">Copy report</button>
               <span id="auditMsg" role="status" class="mono" style="font-size:.8rem;color:var(--red2)"></span>
             </div>
-            <p class="method"><strong style="color:var(--muted)">Method, in the open:</strong> integrity 35 points scaled by hash coverage · resilience 25 (verified backup 15, more than one host 10) · governance 25 (approval gates 15, external execution off or gated 10) · storage headroom 15. A transparent triage heuristic for a first conversation — not a certification, security audit, or valuation. The proposed audit pilot would inspect the actual files under an agreed scope — none sold yet.</p>
+            <p class="method"><strong style="color:var(--muted)">Method, in the open:</strong> integrity 35 points scaled by hash coverage · resilience 25 (verified backup 15, more than one host 10) · governance 25 (approval gates entered 15, external execution entered off or gated 10) · storage headroom 15 (blank storage earns none; inconsistent counts are flagged, not silently capped). A transparent triage heuristic for a first conversation — not a certification, security audit, or valuation. The proposed audit pilot would inspect the actual files under an agreed scope — none sold yet.</p>
           </div>
         </div>
       </div>
@@ -1869,21 +1869,21 @@ var BOTS=[
   }
   function render(){
     var name=el.aName.value.trim()||'Unnamed estate';
-    var files=n('aFiles'), hashed=Math.min(n('aHashed'),files||n('aHashed')), scripts=n('aScripts'),
+    var files=n('aFiles'), rawHashed=n('aHashed'), hashed=Math.min(rawHashed,files||rawHashed), scripts=n('aScripts'),
         dbs=n('aDbs'), size=n('aSize'), services=n('aServices'), storage=Math.min(n('aStorage'),100),
         hosts=n('aHosts'), backup=el.aBackup.value, gates=el.aGates.value==='yes', externalOff=el.aExternal.value==='off';
     var coverage=files?Math.min(hashed/files,1):0;
     var integrity=35*coverage;
     var resilience=(backup==='verified'?15:0)+(hosts>=2?10:0);
     var governance=(gates?15:0)+(externalOff?10:0);
-    var headroom=storage<=70?15:(storage<=85?10:(storage<=95?5:2));
+    var headroom=!storage?0:(storage<=70?15:(storage<=85?10:(storage<=95?5:2)));
     var score=Math.round(integrity+resilience+governance+headroom);
     document.getElementById('auditScore').textContent=files?score:'—';
     var verdict=!files?'Enter a file census and the audit will triage integrity, resilience, governance, and storage headroom.':
       score>=85?name+' scores strongly on the numbers entered here — that is triage from self-reported inputs, not independent verification. The proposed audit pilot would inspect duplicates, secrets, and provenance under an agreed scope.':
-      score>=70?name+' has a sound base with specific gaps below. Close them before a sale, license, migration, or fundraise depends on the numbers.':
-      score>=50?name+' is a real build with owner gates by design, carrying concentration risk. The findings below are the difference between impressive and dependable.':
-      name+' needs verification and resilience work before anyone should rely on it. Start with the ranked actions, in order.';
+      score>=70?name+' has a sound base on the numbers entered here, with specific gaps below — triage from self-reported inputs, not independent verification. Close the gaps before a sale, license, migration, or fundraise depends on the numbers.':
+      score>=50?name+' scores in the middle on the numbers entered here — triage from self-reported inputs, not independent verification, and not a finding that the build or its gates work as entered. The findings below name the gaps to close.':
+      name+' needs verification and resilience work on the numbers entered here before anyone should rely on it — triage from self-reported inputs, not independent verification. Start with the ranked actions, in order.';
     document.getElementById('auditVerdict').textContent=verdict;
     var kpis=[
       [files?(coverage*100).toFixed(1)+'%':'—','hash coverage'],
@@ -1910,15 +1910,19 @@ var BOTS=[
     if(!files){findings.push('No census entered yet — file, script, and database counts are the minimum evidence base.'); actions.push('Run a metadata census before making any claim about the estate.')}
     if(files&&coverage<1){findings.push(fmt(files-hashed)+' of '+fmt(files)+' files have no hash yet ('+(coverage*100).toFixed(1)+'% coverage).'); actions.push('Finish the checkpointed SHA-256 hashing to 100% and keep the manifest.')}
     if(files&&coverage>=1) findings.push('Hash coverage is complete on the entered census.');
-    if(backup!=='verified'){findings.push(backup==='none'?'No redundant backup.':'No restore-tested redundant backup is confirmed.'); actions.unshift('Make a redundant backup and test a restore — an untested copy is a hope.')}
+    if(files&&rawHashed>files){findings.push('Entered hashed count ('+fmt(rawHashed)+') exceeds entered file count ('+fmt(files)+') — capped at 100% here; the census inputs disagree.'); actions.push('Correct the census inputs so hashed files cannot exceed total files, then re-run the triage.')}
+    if(files&&scripts>files){findings.push('Entered script count ('+fmt(scripts)+') exceeds entered file count ('+fmt(files)+') — scripts are a subset of files, so the census inputs disagree.'); actions.push('Correct the census inputs so scripts cannot exceed total files, then re-run the triage.')}
+    if(files&&!storage) findings.push('Peak storage not entered — no storage-headroom points awarded for a blank.');
+    if(backup!=='verified'){findings.push(backup==='none'?'No redundant backup entered.':'No restore-tested redundant backup is confirmed in the inputs.'); actions.unshift('Make a redundant backup and test a restore — an untested copy is a hope.')}
+    else findings.push('Entered as a verified, restore-tested backup — self-reported here, not checked by this tool.');
     if(hosts<=1&&files){findings.push('Single host: one device failure, kill, or loss takes the whole estate offline.'); actions.push('Move the public and delivery layer to a second, hosted home.')}
     if(storage>=95){findings.push('Peak storage at '+storage+'% leaves almost no room for scans, snapshots, or recovery.'); actions.push('Add storage headroom before the next snapshot or scan.')}
     else if(storage>=85){findings.push('Peak storage at '+storage+'% is tight for snapshots and recovery.'); actions.push('Plan storage headroom before growth forces it.')}
     if(dbs>=100) findings.push(fmt(dbs)+' databases need lineage, ownership, and duplicate checks before any subset is sold or licensed.');
     if(scripts>=1000) findings.push(fmt(scripts)+' scripts: capability at scale, and duplication risk at the same scale.');
-    if(gates) findings.push('Owner approval gates are in place.');
+    if(gates) findings.push('Entered as owner-gated — self-reported here, not checked by this tool.');
     else if(files){findings.push('No approval gates: automation can promote unproven work.'); actions.push('Put an owner gate in front of external, financial, and irreversible actions.')}
-    if(externalOff) findings.push('External execution is off or gated.');
+    if(externalOff) findings.push('Entered as external execution off or gated — self-reported here, not checked by this tool.');
     else if(files){findings.push('External execution is on — audit its allowlist and logs first.'); actions.push('Review every external action path and its approval log.')}
     if(services) findings.push(fmt(services)+' entered service'+(services===1?'':'s')+' on '+size.toFixed(2)+' GB entered.');
     actions.push('Run secrets and provenance checks before licensing or sharing any subset.');
@@ -1940,9 +1944,9 @@ var BOTS=[
       parts.map(function(p){return p[0]+': '+(Math.round(p[1]*10)/10)+' / '+p[2]}).join('\n'),'',
       'FINDINGS',findings.map(function(f){return '- '+f}).join('\n'),'',
       'RANKED NEXT ACTIONS',actions.map(function(a,i){return (i+1)+'. '+a}).join('\n'),'',
-      'METHOD: integrity 35 scaled by hash coverage; resilience 25 (verified backup 15, more than one host 10); governance 25 (approval gates 15, external execution off/gated 10); storage headroom 15.',
+      'METHOD: integrity 35 scaled by hash coverage; resilience 25 (backup entered verified 15, more than one host 10); governance 25 (approval gates entered 15, external execution entered off/gated 10); storage headroom 15 (blank storage earns none; inconsistent counts flagged). All inputs self-reported, none checked by this tool.',
       'A transparent triage heuristic — not a certification, security audit, or valuation.',
-      'Full pilot audit: rbevell97@gmail.com'
+      'Proposed pilot enquiries (not sold yet; final pricing is Robert\'s decision): rbevell97@gmail.com'
     ].join('\n');
   }
   form.addEventListener('input',render);
