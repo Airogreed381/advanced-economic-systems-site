@@ -6,6 +6,16 @@
 <meta name="color-scheme" content="dark">
 <meta name="description" content="Advanced Economic Systems (AES) / AIROGREEDS Fractal Agentic Colony / MythOS — a fractal, recursive software estate built solo on Android in Arkansas. 15.03 GB verified live in Termux (269,235 files) plus a 20 GB owner-reported external archive, ~35 GB combined. Nine working services, 30,984 scripts, 466 databases, 5,000 capabilities. Pre-revenue, honestly.">
 <title>Advanced Economic Systems — AIROGREEDS Fractal Colony / MythOS</title>
+<link rel="canonical" href="https://advancedeconomicsystems.tech/">
+<meta name="theme-color" content="#060304">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Advanced Economic Systems">
+<meta property="og:title" content="One phone. One owner. A fractal colony of software.">
+<meta property="og:description" content="9 working services, 269,235 files, 30,984 scripts and 466 databases — built solo, AI-assisted, in Termux on one Android phone in Little Rock. Working audit demo, verified proof, honest $0 revenue.">
+<meta property="og:url" content="https://advancedeconomicsystems.tech/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Advanced Economic Systems — AES / AIROGREEDS / MythOS">
+<meta name="twitter:description" content="A working, owner-governed software colony built on one phone. Run the estate audit demo and check every number.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -403,6 +413,71 @@
   .fact-panel dd{margin:0;font-family:"IBM Plex Mono",monospace;font-size:.88rem;font-weight:600;color:#fff;text-align:right}
   .fact-panel dd small{display:block;font-size:.68rem;font-weight:400;color:var(--red2)}
   .fact-panel .note{font-size:.86rem;color:var(--muted);margin:16px 0 0;border-top:1px solid var(--line2);padding-top:14px}
+
+  /* Fund criteria ledger + working audit instrument */
+  .ledger{border:1px solid var(--line2);background:var(--panel)}
+  .ledger-row{display:grid;gap:8px;padding:18px 20px;border-bottom:1px solid var(--line)}
+  .ledger-row:last-child{border-bottom:0}
+  @media(min-width:860px){.ledger-row{grid-template-columns:190px minmax(0,1fr) 150px;gap:24px;align-items:start}}
+  .ledger-row h3{font-size:.98rem}
+  .ledger-row p{margin:0;color:var(--muted);font-size:.93rem}
+  .ledger-row p strong{color:#fff}
+  .state{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.07em;color:var(--red2);border:1px solid var(--red);padding:7px 10px;text-align:center;justify-self:start}
+  @media(min-width:860px){.state{justify-self:end;width:100%}}
+  .state.pending{border-color:var(--line2);color:var(--muted)}
+  .beyond{display:grid;gap:0;margin-top:26px;border-top:1px solid var(--line2)}
+  @media(min-width:760px){.beyond{grid-template-columns:1fr 1fr;column-gap:36px}}
+  .beyond div{padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;color:var(--muted);font-size:.93rem}
+  .beyond b{color:#fff}
+  .beyond .no{font-family:"IBM Plex Mono",monospace;color:var(--red);font-size:.76rem;padding-top:3px;flex:none}
+  .instrument{border:1px solid var(--red);background:var(--bg2);box-shadow:0 24px 70px rgba(143,0,15,.18)}
+  .instrument-bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:14px 18px;background:var(--blood);border-bottom:1px solid var(--line2)}
+  .instrument-bar .mono{font-size:.78rem;color:var(--muted)}
+  .instrument-grid{display:grid}
+  @media(min-width:980px){.instrument-grid{grid-template-columns:430px minmax(0,1fr)}}
+  .audit-form{padding:22px;border-bottom:1px solid var(--line)}
+  @media(min-width:980px){.audit-form{border-bottom:0;border-right:1px solid var(--line)}}
+  .preset-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+  .field-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px}
+  .field{min-width:0}
+  .field.wide{grid-column:1/-1}
+  .field label{display:block;font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.1em;color:var(--red2);text-transform:uppercase;margin-bottom:7px}
+  .field input,.field select{width:100%;background:var(--bg);border:1px solid var(--line2);color:var(--ink);padding:11px 12px;font:500 1rem "IBM Plex Mono",ui-monospace,monospace;border-radius:0;min-width:0}
+  .field input:focus,.field select:focus{outline:2px solid var(--red);outline-offset:2px}
+  .audit-out{padding:22px;min-width:0}
+  @media(min-width:760px){.audit-form,.audit-out{padding:28px}}
+  .score-line{display:grid;gap:18px;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--line)}
+  @media(min-width:620px){.score-line{grid-template-columns:150px minmax(0,1fr)}}
+  .score-num{font-family:"IBM Plex Mono",monospace;font-size:3.4rem;line-height:1;color:#fff;letter-spacing:-.06em}
+  .score-num small{font-size:1rem;color:var(--faint)}
+  .score-label{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.13em;color:var(--red2);margin-top:8px}
+  .score-line p{margin:0;color:var(--muted);font-size:.92rem}
+  .score-line p strong{color:#fff}
+  .audit-kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:20px 0}
+  @media(min-width:700px){.audit-kpis{grid-template-columns:repeat(4,1fr)}}
+  .audit-kpis div{background:var(--panel);padding:14px;min-width:0}
+  .audit-kpis b{display:block;font-family:"IBM Plex Mono",monospace;color:#fff;font-size:1.02rem;overflow-wrap:anywhere}
+  .audit-kpis span{font-size:.76rem;color:var(--faint)}
+  .breakdown{margin:6px 0 20px}
+  .findings{display:grid;gap:22px}
+  @media(min-width:700px){.findings{grid-template-columns:1fr 1fr}}
+  .findings h3{font-size:.96rem;margin-bottom:10px;color:var(--red2)}
+  .findings ol,.findings ul{margin:0;padding-left:1.2rem;color:var(--muted);font-size:.91rem;display:grid;gap:8px}
+  .method{font-size:.84rem;color:var(--faint);border-top:1px dashed var(--line2);margin-top:22px;padding-top:16px}
+  .evidence-index{margin-top:34px}
+  .milestones{display:grid;gap:1px;background:var(--line);border:1px solid var(--line2);margin-top:22px}
+  @media(min-width:860px){.milestones{grid-template-columns:repeat(4,1fr)}}
+  .milestones article{background:var(--panel);padding:20px}
+  .milestones .when{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--red2);letter-spacing:.1em}
+  .milestones h3{font-size:1rem;margin:9px 0 8px}
+  .milestones ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--muted);font-size:.9rem}
+  .milestones li{display:flex;gap:9px}
+  .milestones li::before{content:"▲";color:var(--red);font-size:.6rem;margin-top:5px;flex:none}
+  @media print{
+    header,.ctas,.tabs,.roster-tools,.intel-controls,.bot-toggle,.preset-row,#copyBtn{display:none!important}
+    body{background:#fff;color:#111} section{padding:28px 0}
+    .lede,.card p,.node p,.ledger-row p,.beyond div{color:#333}
+  }
 </style>
 </head>
 <body>
@@ -411,7 +486,7 @@
   <div class="wrap nav">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span>Advanced Economic Systems<small>AES · AIROGREEDS · MythOS</small></span></a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#judges">For judges</a><a href="#build">Proof</a><a href="#cgc">CGC R&amp;D</a><a href="#funds">Use of funds</a><a href="#story">Why Robert</a><a href="#colony">Colony</a><a href="#bots">Bots</a><a href="#offers">Offers</a>
+      <a href="#judges">For judges</a><a href="#criteria">Criteria</a><a href="#demo">Working demo</a><a href="#build">Proof</a><a href="#cgc">CGC R&amp;D</a><a href="#funds">Use of funds</a><a href="#colony">Colony</a><a href="#offers">Offers</a>
     </nav>
     <a class="btn" href="#contact">Contact</a>
   </div>
@@ -428,8 +503,8 @@
           <h1>One phone. One owner. <em>A fractal colony of software.</em></h1>
           <p class="lede"><strong style="color:#fff">What I built:</strong> Advanced Economic Systems (AES) — AIROGREEDS and MythOS — a working, owner-governed software colony of <strong style="color:#fff">9 services, 269,235 files, 30,984 scripts, and 466 databases</strong>, designed and operated solo by Robert Bevell, AI-assisted, in Termux on one Android phone. <strong style="color:#fff">Why it matters:</strong> it turns a sprawling solo codebase into measured, audited, sellable work — audits, cited research, and code licensing — without a team, a lab, or prior funding.</p>
           <div class="ctas">
-            <a class="btn" href="#judges">30-second demo for judges</a>
-            <a class="btn ghost" href="#build">See the verified proof</a>
+            <a class="btn" href="#demo">Run the working audit</a>
+            <a class="btn ghost" href="#criteria">Every fund criterion</a>
             <a class="btn ghost" href="#funds">What $10k / $50k / $100k does</a>
           </div>
           <p class="hero-note"><strong>~35 GB combined estate:</strong> 15.03 GB live in Termux and verified by scan, plus 20 GB on an external hard drive — owner-reported, inventory pending, and never mixed into the scanned counts.</p>
@@ -462,14 +537,114 @@
       </div>
       <div class="intel-sub" style="margin-top:40px">
         <h3>The 30-second demo</h3>
-        <p class="lede">Three clicks, all on this page. The estate itself stays local and owner-governed, so the public demo is its verified snapshot and interactive records — not a fake live console.</p>
+        <p class="lede">Three clicks, all on this page — starting with software that actually runs here. The private estate stays local and owner-governed, so there is no fake live console and the phone is never exposed to the internet.</p>
       </div>
       <div class="ladder" aria-label="Thirty second demo">
-        <div class="rung"><b>0–10 SEC · PROOF</b><h3>Open the dashboard</h3><p>Switch Overview → 9 Services → Commercial. Real Dec 12 counts, ports, health, and the honest $0.</p><div class="ctas"><a class="btn" href="#build">1 · Proof</a></div></div>
-        <div class="rung"><b>10–20 SEC · CGC</b><h3>See how agents are governed</h3><p>Creator proposes, Governor permits, Critic tests, Coordinator routes. Nothing skips the gate.</p><div class="ctas"><a class="btn" href="#cgc">2 · CGC R&amp;D</a></div></div>
-        <div class="rung"><b>20–30 SEC · AGENTS</b><h3>Compare two agents</h3><p>Pick any two of 21 agents and compare role-based profiles across six dimensions — labelled as profiles, not IQ scores.</p><div class="ctas"><a class="btn" href="#intelligence">3 · Compare</a></div></div>
+        <div class="rung"><b>0–10 SEC · RUN IT</b><h3>Audit an estate</h3><p>The working AES Snapshot Audit is preloaded with the verified Dec 12 counts. Change any number — findings, risks, and the downloadable report update instantly.</p><div class="ctas"><a class="btn" href="#demo">1 · Working demo</a></div></div>
+        <div class="rung"><b>10–20 SEC · PROOF</b><h3>Check the nine services</h3><p>Switch Overview → 9 Services → Commercial. Real counts, ports, health, evidence method, and the honest $0.</p><div class="ctas"><a class="btn" href="#build">2 · Proof</a></div></div>
+        <div class="rung"><b>20–30 SEC · GOVERNANCE</b><h3>See the CGC gate</h3><p>Creator proposes, Governor permits, Critic tests, Coordinator routes — then compare any two of 21 agents below.</p><div class="ctas"><a class="btn" href="#cgc">3 · CGC R&amp;D</a></div></div>
       </div>
-      <p class="fineprint">Then the ask, in one line: <strong style="color:#fff">$10k gets it off the phone, $50k productizes it, $100k scales delivery</strong> — itemized under <a href="#funds">Use of funds</a>. The factual sketches, bot roster, and 4-helix colony remain below, unchanged in substance.</p>
+      <div class="ctas">
+        <button class="btn" id="onePagerBtn" type="button">Download judges' one-pager</button>
+        <a class="btn ghost" href="#criteria">Criteria ledger</a>
+        <a class="btn ghost" href="#intelligence">Compare 21 agents</a>
+      </div>
+      <p class="fineprint">Then the ask, in one line: <strong style="color:#fff">$10k gets it off the phone, $50k productizes it, $100k scales delivery</strong> — itemized, with a 90-day plan and risk register, under <a href="#funds">Use of funds</a>.</p>
+    </div>
+  </section>
+
+  <!-- FUND CRITERIA, IN FULL -->
+  <section id="criteria" class="alt">
+    <div class="wrap">
+      <div class="head">
+        <span class="coord">.TECH NO EXCUSES FUND · CRITERIA LEDGER</span>
+        <h2>Every criterion. <em>Answered in public.</em></h2>
+        <p class="lede">The standard is a working build on a .tech domain, an eligible founder, and a short deck or video. AES meets that standard with evidence a judge can inspect — and marks the two items that belong in the signed application instead of pretending a web page can sign them.</p>
+      </div>
+      <div class="ledger" aria-label="Fund criteria and evidence">
+        <div class="ledger-row"><h3>Working build</h3><p><strong>Nine local services returned healthy on Dec 12, 2026</strong> — Command Centre, Marketplace, M-COM, OMNI, and Commercial Stages 1–5. This page also runs real software: the <a href="#demo">Snapshot Audit</a>, a searchable 23-card bot roster, and a 21-agent comparison. Not a mockup, not a waiting list.</p><span class="state">WORKING</span></div>
+        <div class="ledger-row"><h3>Live on .tech</h3><p><a href="https://advancedeconomicsystems.tech">advancedeconomicsystems.tech</a> is the <strong>main public website</strong>, registered Dec 12, 2026 (expires Dec 12, 2027), HTTPS enforced, www redirecting to the main address. It is the full product and company home — not a redirect, landing page, or repository link.</p><span class="state">LIVE</span></div>
+        <div class="ledger-row"><h3>Founder</h3><p><strong>Robert Bevell, 18+, Little Rock, Arkansas, United States.</strong> Solo, AI-assisted and owner-directed, applying as an individual; company formation is in the funded plan. <a href="https://www.linkedin.com/in/robert-bevell-a5718a456/" target="_blank" rel="noopener">LinkedIn</a> is public and linked to this site.</p><span class="state">ELIGIBLE</span></div>
+        <div class="ledger-row"><h3>Stage</h3><p><strong>Pre-revenue, no funding raised, $0 revenue</strong> — day-zero to pre-Series A in substance, with an unusually large build already done. Buyer replies are in and a 15-minute buyer meeting is booked for Dec 15, 2026; no customer, logo, or dollar is claimed before it exists.</p><span class="state">ELIGIBLE</span></div>
+        <div class="ledger-row"><h3>Deck</h3><p>A short, fund-tailored pitch deck accompanies the application: live domain, 30-second demo, verified proof, CGC governance, traction, risks, and use of funds at all three award sizes. Everything in it can be cross-checked on this page.</p><span class="state">READY</span></div>
+        <div class="ledger-row"><h3>All three awards</h3><p>One application, considered for <strong>$10,000, $50,000, and $100,000</strong> equity-free. Each size has its own itemized outcome below — off the phone, productized, then scaled — plus one allocation: 35% cloud and productization, 25% hardware and storage, 25% delivery, 15% foundations.</p><span class="state">ITEMIZED</span></div>
+        <div class="ledger-row"><h3>IP &amp; provenance</h3><p>The founder's IP attestation belongs in the signed application. Publicly, AES does not over-claim: AI assistance is disclosed, the estate has mixed code provenance, and <strong>only scoped, provenance-checked subsets</strong> are offered for licensing after secrets and rights checks. That discipline is part of the product.</p><span class="state pending">IN APPLICATION</span></div>
+        <div class="ledger-row"><h3>Deadline &amp; domain</h3><p>Submissions close <strong>December 15, 2026 at 11:59 PM Pacific</strong>; decisions are expected January 15, 2027. If awarded, fund terms keep the primary site on .tech for 24 months after payment — this domain was built as the main address, not a campaign page.</p><span class="state pending">DUE DEC 15</span></div>
+      </div>
+
+      <div class="intel-sub">
+        <h3>Past the standard</h3>
+        <p class="lede">AI can generate software faster than anyone can trust it. The scarce layer is independent verification: what exists, what runs, what is duplicated, what is safe to sell. AES built that layer for its own 269,235-file estate first — then priced it for everyone else.</p>
+      </div>
+      <div class="beyond" aria-label="What AES provides beyond the fund standard">
+        <div><span class="no">01</span><span><b>A tool judges can run.</b> The Snapshot Audit below calculates findings and exports a report, using the same triage logic behind the $495 pilot.</span></div>
+        <div><span class="no">02</span><span><b>An evidence index.</b> Every headline number carries its method, date, and exclusion — including the 20 GB that is deliberately not counted.</span></div>
+        <div><span class="no">03</span><span><b>Security by boundary.</b> Private services stay on 127.0.0.1 with owner gates; the public product never exposes the phone.</span></div>
+        <div><span class="no">04</span><span><b>A 90-day operating plan.</b> Dated outputs, measurable checks, and a risk register — not “build the MVP” after the check.</span></div>
+        <div><span class="no">05</span><span><b>Governance research.</b> Creator, Governor, Critic, Coordinator — with funded, measured evaluations replacing role profiles.</span></div>
+        <div><span class="no">06</span><span><b>Revenue routes already mapped.</b> 1,003 international targets, fixed-price pilots, a packaged Market Map, and scoped code licensing.</span></div>
+        <div><span class="no">07</span><span><b>Honest zeros.</b> $0 revenue, 567 records rather than 567 live processes, illustrative renders labelled as imagery.</span></div>
+        <div><span class="no">08</span><span><b>Built to survive.</b> Checkpointed scans and idempotent restarts proven under Android kills and 98%-full storage.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKING PRODUCT DEMO -->
+  <section id="demo">
+    <div class="wrap">
+      <div class="head">
+        <span class="coord">WORKING DEMO · AES ESTATE SNAPSHOT AUDIT</span>
+        <h2>Don't take the pitch. <em>Run the product.</em></h2>
+        <p class="lede">Preloaded with AES's verified December 12, 2026 counts — including the weaknesses funding is meant to fix. Replace them with any codebase's census and the triage, findings, ranked actions, and report rebuild instantly.</p>
+      </div>
+      <div class="instrument">
+        <div class="instrument-bar">
+          <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="mono">AES Snapshot Audit · runs entirely in your browser · nothing you type is sent or stored</span>
+          <span class="snapshot">LIVE TOOL</span>
+        </div>
+        <div class="instrument-grid">
+          <form class="audit-form" id="auditForm">
+            <div class="preset-row">
+              <button class="filter" id="presetAes" type="button">AES · verified Dec 12</button>
+              <button class="filter" id="presetBlank" type="button">Your estate</button>
+            </div>
+            <div class="field-grid">
+              <div class="field wide"><label for="aName">Estate name</label><input id="aName" type="text" value="Advanced Economic Systems — verified live estate" autocomplete="off"></div>
+              <div class="field"><label for="aFiles">Files</label><input id="aFiles" type="number" min="0" step="1" value="269235"></div>
+              <div class="field"><label for="aHashed">Files hash-checked</label><input id="aHashed" type="number" min="0" step="1" value="242591"></div>
+              <div class="field"><label for="aScripts">Scripts</label><input id="aScripts" type="number" min="0" step="1" value="30984"></div>
+              <div class="field"><label for="aDbs">Databases</label><input id="aDbs" type="number" min="0" step="1" value="466"></div>
+              <div class="field"><label for="aSize">Size (GB)</label><input id="aSize" type="number" min="0" step="0.01" value="15.03"></div>
+              <div class="field"><label for="aServices">Working services</label><input id="aServices" type="number" min="0" step="1" value="9"></div>
+              <div class="field"><label for="aStorage">Peak storage used %</label><input id="aStorage" type="number" min="0" max="100" step="1" value="98"></div>
+              <div class="field"><label for="aHosts">Hosts / devices</label><input id="aHosts" type="number" min="0" step="1" value="1"></div>
+              <div class="field wide"><label for="aBackup">Redundant, restore-tested backup</label><select id="aBackup"><option value="unconfirmed" selected>Not yet confirmed</option><option value="verified">Yes — verified</option><option value="none">No</option></select></div>
+              <div class="field"><label for="aGates">Approval gates</label><select id="aGates"><option value="yes" selected>Owner-gated</option><option value="no">None</option></select></div>
+              <div class="field"><label for="aExternal">External execution</label><select id="aExternal"><option value="off" selected>Off / gated</option><option value="on">On</option></select></div>
+            </div>
+            <p class="method">AES preset, exactly: 15.03 GB live in Termux; the separate 20 GB owner-reported external archive is excluded. Peak storage hit 98% full. One phone is the point — and the risk.</p>
+          </form>
+          <div class="audit-out" aria-live="polite">
+            <div class="score-line">
+              <div><div class="score-num"><span id="auditScore">—</span><small> / 100</small></div><div class="score-label">READINESS TRIAGE</div></div>
+              <p id="auditVerdict"></p>
+            </div>
+            <div class="audit-kpis" id="auditKpis"></div>
+            <div class="breakdown" id="auditBars"></div>
+            <div class="findings">
+              <div><h3>Findings</h3><ul id="auditFindings"></ul></div>
+              <div><h3>Ranked next actions</h3><ol id="auditActions"></ol></div>
+            </div>
+            <div class="ctas">
+              <button class="btn" id="downloadAudit" type="button">Download audit report</button>
+              <button class="btn ghost" id="copyAudit" type="button">Copy report</button>
+              <span id="auditMsg" role="status" class="mono" style="font-size:.8rem;color:var(--red2)"></span>
+            </div>
+            <p class="method"><strong style="color:var(--muted)">Method, in the open:</strong> integrity 35 points scaled by hash coverage · resilience 25 (verified backup 15, more than one host 10) · governance 25 (approval gates 15, external execution off or gated 10) · storage headroom 15. A transparent triage heuristic for a first conversation — not a certification, security audit, or valuation. The paid audit inspects the actual files.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -530,6 +705,21 @@
         <div><b>Buyer replies already in</b><span>Code- and data-licensing buyers have replied to outreach — including detailed fit criteria, not just polite no's. No logos are shown because no one has agreed to be a logo.</span></div>
         <div><b>A buyer meeting is booked</b><span>A 15-minute meeting with a code-licensing buyer is on the calendar for December 15, 2026, with more conversations in thread.</span></div>
         <div><b>Outreach is running</b><span>International outreach to new contacts is active, with a suppression list for bounces and opt-outs. Revenue is still $0 — traction, not theatre.</span></div>
+      </div>
+
+      <div class="evidence-index">
+        <div class="intel-sub" style="margin-top:0">
+          <h3>Evidence index</h3>
+          <p class="lede">How each number was obtained, and what it does not include. A judge should never have to guess which figures are measured.</p>
+        </div>
+        <div class="ledger" style="margin-top:20px" aria-label="Evidence index">
+          <div class="ledger-row"><h3>269,235 files · 15.03 GB</h3><p>Complete metadata scan of the live Termux estate, Dec 12, 2026: 68,655 directories, 1,025 top-level entries, 30,984 scripts, 466 databases, 5.33 GB fractal colony tree.</p><span class="state">SCANNED</span></div>
+          <div class="ledger-row"><h3>242,591 hash-checked</h3><p>Byte-for-byte SHA-256 scan, checkpointed per file so an Android kill loses no progress. <strong>~90% complete</strong>; the remaining ~10% is stated, not rounded away.</p><span class="state">CHECKPOINTED</span></div>
+          <div class="ledger-row"><h3>9 / 9 services</h3><p>Local health checks on ports 8000 and 8011–8018, all returning 200 on Dec 12, 2026, with Stage 4 probing the rest read-only. Local-only; this page is a snapshot, not a live feed.</p><span class="state">HEALTH-CHECKED</span></div>
+          <div class="ledger-row"><h3>5,000 · 567 · 1,003</h3><p>5,000 catalogued Marketplace capabilities; 567 agent <strong>records</strong> across 8 workstreams, not live processes; 1,003 researched international buyers, agencies, programs, and marketplaces.</p><span class="state">CATALOGUED</span></div>
+          <div class="ledger-row"><h3>20 GB external archive</h3><p>Owner-reported external hard drive, inventory pending. It appears only in the ~35 GB combined total and in <strong>no scanned count</strong> on this page.</p><span class="state pending">OWNER-REPORTED</span></div>
+          <div class="ledger-row"><h3>$0 revenue</h3><p>Ledger and revenue operations report zero because no payment has landed. Replies and a booked buyer meeting are traction; they are never dressed up as sales.</p><span class="state">ON THE RECORD</span></div>
+        </div>
       </div>
     </div>
   </section>
@@ -618,11 +808,36 @@
         <div class="fund"><b class="pct">25%</b><div><h3>Delivery capacity</h3><p>Operator time and tooling to deliver pilot audits and research briefs at volume — turning the 1,003-target map into paying engagements.</p></div></div>
         <div class="fund"><b class="pct">15%</b><div><h3>Business foundations</h3><p>Company formation, contracts, payment rails, and the licensing paperwork code buyers require before a deal can close.</p></div></div>
       </div>
+      <div class="intel-sub">
+        <h3>The first 90 days after funding</h3>
+        <p class="lede">Outputs a funder can check, in order. Revenue is a target worked toward, never a promise written into a plan.</p>
+      </div>
+      <div class="milestones" aria-label="Ninety day plan">
+        <article><span class="when">DAYS 1–30 · SURVIVE</span><h3>Off the single phone</h3><ul><li>Development machine, redundant storage, restore-tested backup</li><li>Finish the SHA-256 scan to 269,235 / 269,235</li><li>Inventory and hash the 20 GB external archive</li><li>Secrets and provenance scan before any code package</li></ul></article>
+        <article><span class="when">DAYS 31–60 · PRODUCTIZE</span><h3>A hosted, safe product</h3><ul><li>Public audit and demos hosted properly on .tech</li><li>Company, contracts, invoices, and payment rails</li><li>Sample audit and pilot delivery checklist published</li><li>Private services stay gated; no phone exposed</li></ul></article>
+        <article><span class="when">DAYS 61–90 · PROVE</span><h3>Measured, not described</h3><ul><li>CGC acceptance tests with published pass / fail results</li><li>Pilot audits and briefs delivered against the target map</li><li>Scoped licensing subsets prepared per buyer criteria</li><li>Public progress report — including what missed</li></ul></article>
+        <article><span class="when">MONTHS 4–12 · SCALE</span><h3>Capacity with evidence</h3><ul><li>Contract delivery and sales capacity at the $100k level</li><li>Monitoring, redundancy, and repeatable audit pipeline</li><li>Research desk and Market Map as standing products</li><li>Revenue reported when real, $0 until then</li></ul></article>
+      </div>
+
+      <div class="intel-sub">
+        <h3>Risks, named before a judge has to find them</h3>
+      </div>
+      <div class="ledger" style="margin-top:20px" aria-label="Risk register">
+        <div class="ledger-row"><h3>One phone</h3><p>The live estate has a single host that Android can kill and that has hit 98% full. <strong>Mitigation now:</strong> checkpointing and idempotent restarts. <strong>Funded fix:</strong> machine, redundant storage, restore-tested backups in days 1–30.</p><span class="state">FUNDED FIRST</span></div>
+        <div class="ledger-row"><h3>Solo capacity</h3><p>One operator limits delivery volume. Pilots are therefore fixed-scope and taken a few at a time; $50k adds tooling and operator time, $100k adds contract capacity.</p><span class="state">SCOPED</span></div>
+        <div class="ledger-row"><h3>Code provenance</h3><p>AI-assisted, mixed-provenance code cannot be licensed as one clean block. Only scoped subsets pass secrets, rights, and provenance checks — slower, and the reason buyers can trust the package.</p><span class="state">GATED</span></div>
+        <div class="ledger-row"><h3>Buyer trust</h3><p>Some code buyers require human-written, team-produced code with pull-request history; AES will not pretend to be that. The routes pursued are audits, research, agencies, and buyers whose criteria fit a solo estate.</p><span class="state">DISCLOSED</span></div>
+        <div class="ledger-row"><h3>No revenue yet</h3><p>Replies and a booked meeting are not sales. If funding does not come, the estate still runs, outreach still continues, and the pilots stay for sale — slower, on the phone, as it was built.</p><span class="state pending">$0 TODAY</span></div>
+      </div>
+
       <div class="faq">
         <details><summary>Is the build real, or is this a mockup?</summary><p>Real. Nine local services (ports 8000, 8011–8018) returned healthy on December 12, 2026, and the counts come from the estate's own metadata scan: 269,235 files, 15.03 GB, 30,984 scripts, 466 databases, a 5.33 GB fractal colony tree. Those counts cover the live Termux estate only; the 20 GB external drive is owner-reported and excluded (~35 GB combined). The sketches are architecture diagrams and the agent renders are illustrative imagery, not photos or specifications — the red as-is panels beside each layer carry the facts.</p></details>
         <details><summary>Who built it?</summary><p>Robert Bevell, solo, in Arkansas — AI-assisted and owner-directed. That is stated plainly because code buyers and judges deserve to know exactly what they are looking at. <a href="https://www.linkedin.com/in/robert-bevell-a5718a456/" target="_blank" rel="noopener">LinkedIn profile</a>.</p></details>
         <details><summary>Why is revenue $0?</summary><p>Because that is the truth today. The estate spent its life being built; commercialization — five commercial stages, the 1,003-target market map, fixed-price pilots — is the current push. This page will be updated when the number changes.</p></details>
-        <details><summary>Can I license code or hire the estate?</summary><p>Yes. Pilot audits and research briefs are <a href="#offers">fixed-price below</a>, and non-exclusive code licensing is open per subset. Email <a href="mailto:rbevell97@gmail.com">rbevell97@gmail.com</a> with what you need.</p></details>
+        <details><summary>Why can't judges click into the nine live services?</summary><p>Because they run on a personal phone, on 127.0.0.1, behind owner-approval gates — exposing them would be a security failure, not a demo. Judges get the working <a href="#demo">Snapshot Audit</a>, the searchable roster, the agent comparison, and a dated verified snapshot instead. A hosted, safely separated demo is a funded days-31–60 output.</p></details>
+        <details><summary>What is the actual product?</summary><p>One narrow wedge first: independent verification for software estates — the $495 Codebase Snapshot Audit, backed by cited research briefs and scoped code licensing. The colony is the machinery and the first proof; the audit is what a customer buys.</p></details>
+        <details><summary>Are the agent intelligence scores measurements?</summary><p>No, and the page says so where they appear. They are role-based profiles showing how central each dimension is to an agent's job. Funded work replaces profiles with CGC acceptance tests and published pass / fail results.</p></details>
+        <details><summary>Can I license code or hire the estate?</summary><p>Yes. Pilot audits and research briefs are <a href="#offers">fixed-price below</a>, and non-exclusive code licensing is open per provenance-checked subset. Email <a href="mailto:rbevell97@gmail.com">rbevell97@gmail.com</a> with what you need.</p></details>
       </div>
     </div>
   </section>
@@ -1440,6 +1655,156 @@ var BOTS=[
     var t=selA.value; selA.value=selB.value; selB.value=t; renderCompare();
   });
   renderCompare();
+})();
+
+/* Working Snapshot Audit + judges' one-pager. Client-side only; no storage. */
+(function(){
+  var form=document.getElementById('auditForm'); if(!form) return;
+  var ids=['aName','aFiles','aHashed','aScripts','aDbs','aSize','aServices','aStorage','aHosts','aBackup','aGates','aExternal'];
+  var el={}; ids.forEach(function(id){el[id]=document.getElementById(id)});
+  var report='';
+  function n(id){var v=parseFloat(el[id].value); return isFinite(v)&&v>0?v:0}
+  function fmt(v){return Math.round(v).toLocaleString('en-US')}
+  function download(name,text){
+    var url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));
+    var a=document.createElement('a'); a.href=url; a.download=name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(url)},1000);
+  }
+  function list(id,items){
+    var box=document.getElementById(id); box.innerHTML='';
+    items.forEach(function(t){var li=document.createElement('li'); li.textContent=t; box.appendChild(li)});
+  }
+  function render(){
+    var name=el.aName.value.trim()||'Unnamed estate';
+    var files=n('aFiles'), hashed=Math.min(n('aHashed'),files||n('aHashed')), scripts=n('aScripts'),
+        dbs=n('aDbs'), size=n('aSize'), services=n('aServices'), storage=Math.min(n('aStorage'),100),
+        hosts=n('aHosts'), backup=el.aBackup.value, gates=el.aGates.value==='yes', externalOff=el.aExternal.value==='off';
+    var coverage=files?Math.min(hashed/files,1):0;
+    var integrity=35*coverage;
+    var resilience=(backup==='verified'?15:0)+(hosts>=2?10:0);
+    var governance=(gates?15:0)+(externalOff?10:0);
+    var headroom=storage<=70?15:(storage<=85?10:(storage<=95?5:2));
+    var score=Math.round(integrity+resilience+governance+headroom);
+    document.getElementById('auditScore').textContent=files?score:'—';
+    var verdict=!files?'Enter a file census and the audit will triage integrity, resilience, governance, and storage headroom.':
+      score>=85?name+' is in strong shape on this triage: verified, redundant, and governed. The paid audit would now inspect duplicates, secrets, and provenance.':
+      score>=70?name+' has a sound base with specific gaps below. Close them before a sale, license, migration, or fundraise depends on the numbers.':
+      score>=50?name+' is a real, governed build carrying concentration risk. The findings below are the difference between impressive and dependable.':
+      name+' needs verification and resilience work before anyone should rely on it. Start with the ranked actions, in order.';
+    document.getElementById('auditVerdict').textContent=verdict;
+    var kpis=[
+      [files?(coverage*100).toFixed(1)+'%':'—','hash coverage'],
+      [files?fmt(Math.max(files-hashed,0)):'—','files not hash-checked'],
+      [files?(scripts/files*100).toFixed(1)+'%':'—','of files are scripts'],
+      [services?fmt(files/services):'—','files per working service']
+    ];
+    var kbox=document.getElementById('auditKpis'); kbox.innerHTML='';
+    kpis.forEach(function(k){
+      var d=document.createElement('div'), b=document.createElement('b'), s=document.createElement('span');
+      b.textContent=k[0]; s.textContent=k[1]; d.appendChild(b); d.appendChild(s); kbox.appendChild(d);
+    });
+    var parts=[['Integrity',integrity,35],['Resilience',resilience,25],['Governance',governance,25],['Storage headroom',headroom,15]];
+    var bbox=document.getElementById('auditBars'); bbox.innerHTML='';
+    parts.forEach(function(p){
+      var row=document.createElement('div'); row.className='bar-row'; row.style.margin='12px 0';
+      row.innerHTML='<div class="labels"><span></span><b></b></div><div class="track"><div class="fill"></div></div>';
+      row.querySelector('span').textContent=p[0];
+      row.querySelector('b').textContent=(Math.round(p[1]*10)/10)+' / '+p[2];
+      row.querySelector('.fill').style.width=(p[2]?p[1]/p[2]*100:0)+'%';
+      bbox.appendChild(row);
+    });
+    var findings=[], actions=[];
+    if(!files){findings.push('No census entered yet — file, script, and database counts are the minimum evidence base.'); actions.push('Run a metadata census before making any claim about the estate.')}
+    if(files&&coverage<1){findings.push(fmt(files-hashed)+' of '+fmt(files)+' files have no hash check yet ('+(coverage*100).toFixed(1)+'% coverage).'); actions.push('Finish the checkpointed SHA-256 scan to 100% and keep the manifest.')}
+    if(files&&coverage>=1) findings.push('Hash coverage is complete on the entered census.');
+    if(backup!=='verified'){findings.push(backup==='none'?'No redundant backup.':'No restore-tested redundant backup is confirmed.'); actions.unshift('Make a redundant backup and prove a restore — an untested copy is a hope.')}
+    if(hosts<=1&&files){findings.push('Single host: one device failure, kill, or loss takes the whole estate offline.'); actions.push('Move the public and delivery layer to a second, hosted home.')}
+    if(storage>=95){findings.push('Peak storage at '+storage+'% leaves almost no room for scans, snapshots, or recovery.'); actions.push('Add storage headroom before the next snapshot or scan.')}
+    else if(storage>=85){findings.push('Peak storage at '+storage+'% is tight for snapshots and recovery.'); actions.push('Plan storage headroom before growth forces it.')}
+    if(dbs>=100) findings.push(fmt(dbs)+' databases need lineage, ownership, and duplicate checks before any subset is sold or licensed.');
+    if(scripts>=1000) findings.push(fmt(scripts)+' scripts: capability at scale, and duplication risk at the same scale.');
+    if(gates) findings.push('Owner approval gates are in place.');
+    else if(files){findings.push('No approval gates: automation can promote unproven work.'); actions.push('Put an owner gate in front of external, financial, and irreversible actions.')}
+    if(externalOff) findings.push('External execution is off or gated.');
+    else if(files){findings.push('External execution is on — audit its allowlist and logs first.'); actions.push('Review every external action path and its approval log.')}
+    if(services) findings.push(fmt(services)+' working service'+(services===1?'':'s')+' on '+size.toFixed(2)+' GB entered.');
+    actions.push('Run secrets and provenance checks before licensing or sharing any subset.');
+    actions.push('Publish the evidence index: method, date, and exclusions for every headline number.');
+    findings=findings.slice(0,7); actions=actions.slice(0,6);
+    list('auditFindings',findings); list('auditActions',actions);
+    report=[
+      'AES ESTATE SNAPSHOT AUDIT — TRIAGE REPORT','',
+      'Estate: '+name,
+      'Generated: '+new Date().toISOString().slice(0,10)+' · advancedeconomicsystems.tech','',
+      'READINESS TRIAGE: '+(files?score+' / 100':'not scored — no census'),
+      verdict,'',
+      'CENSUS ENTERED',
+      'Files: '+fmt(files)+' · Hash-checked: '+fmt(hashed)+' ('+(coverage*100).toFixed(1)+'%)',
+      'Scripts: '+fmt(scripts)+' · Databases: '+fmt(dbs)+' · Size: '+size.toFixed(2)+' GB',
+      'Working services: '+fmt(services)+' · Hosts: '+fmt(hosts)+' · Peak storage: '+storage+'%',
+      'Backup: '+backup+' · Approval gates: '+(gates?'owner-gated':'none')+' · External execution: '+(externalOff?'off / gated':'on'),'',
+      'SCORE BREAKDOWN',
+      parts.map(function(p){return p[0]+': '+(Math.round(p[1]*10)/10)+' / '+p[2]}).join('\n'),'',
+      'FINDINGS',findings.map(function(f){return '- '+f}).join('\n'),'',
+      'RANKED NEXT ACTIONS',actions.map(function(a,i){return (i+1)+'. '+a}).join('\n'),'',
+      'METHOD: integrity 35 scaled by hash coverage; resilience 25 (verified backup 15, more than one host 10); governance 25 (approval gates 15, external execution off/gated 10); storage headroom 15.',
+      'A transparent triage heuristic — not a certification, security audit, or valuation.',
+      'Full pilot audit: rbevell97@gmail.com'
+    ].join('\n');
+  }
+  form.addEventListener('input',render);
+  form.addEventListener('change',render);
+  form.addEventListener('submit',function(e){e.preventDefault()});
+  function setPreset(v){ids.forEach(function(id,i){el[id].value=v[i]}); render()}
+  document.getElementById('presetAes').addEventListener('click',function(){
+    setPreset(['Advanced Economic Systems — verified live estate',269235,242591,30984,466,15.03,9,98,1,'unconfirmed','yes','off']);
+  });
+  document.getElementById('presetBlank').addEventListener('click',function(){
+    setPreset(['',0,0,0,0,0,0,0,1,'unconfirmed','no','off']); el.aName.focus();
+  });
+  document.getElementById('downloadAudit').addEventListener('click',function(){download('aes-snapshot-audit.txt',report)});
+  document.getElementById('copyAudit').addEventListener('click',function(){
+    var msg=document.getElementById('auditMsg');
+    function done(){msg.textContent='Report copied'; setTimeout(function(){msg.textContent=''},2500)}
+    if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(report).then(done,function(){msg.textContent='Use Download instead'});
+    else msg.textContent='Use Download instead';
+  });
+  document.getElementById('onePagerBtn').addEventListener('click',function(){
+    download('aes-no-excuses-fund-one-pager.txt',[
+      'ADVANCED ECONOMIC SYSTEMS (AES) — AIROGREEDS / MythOS',
+      '.tech No Excuses Fund · judges one-pager',
+      'https://advancedeconomicsystems.tech · Robert Bevell, Little Rock, Arkansas','',
+      'ONE LINE',
+      'A solo-built, AI-assisted software colony — 269,235 files, 30,984 scripts, 466 databases, 9 working services — built and operated from one Android phone, now selling the verification layer it built for itself: codebase audits, cited research, and scoped code licensing.','',
+      'WORKING BUILD (verified Dec 12, 2026)',
+      '- 9/9 local services healthy: Command Centre, Capability Marketplace, M-COM, OMNI, Commercial Stages 1-5 (:8000, :8011-:8018)',
+      '- 15.03 GB live estate scanned; 68,655 directories; 5.33 GB fractal colony; 5,000 capabilities; 567 agent records',
+      '- SHA-256 integrity scan 242,591 / 269,235 (~90%), checkpointed per file',
+      '- On the .tech site: working Snapshot Audit with report export, 23-card bot roster, 21-agent comparison, CGC governance R&D',
+      '- 20 GB external archive is owner-reported and excluded from every scanned count (~35 GB combined)','',
+      'ELIGIBILITY',
+      '- Main public website live on advancedeconomicsystems.tech, HTTPS enforced, registered Dec 12, 2026',
+      '- Founder 18+, Little Rock, Arkansas, US; solo individual; pre-revenue, no funding raised, $0 revenue',
+      '- Short fund-tailored deck accompanies the application; IP attestation is made in the signed application',
+      '- Deadline Dec 15, 2026, 11:59 PM Pacific; decisions expected Jan 15, 2027','',
+      'TRACTION, HONESTLY',
+      'Buyer replies in, including detailed fit criteria; a 15-minute buyer meeting booked Dec 15, 2026; 1,003 international targets mapped; fixed-price pilots live ($349 / $495 / $750). No customers or revenue claimed.','',
+      'USE OF FUNDS',
+      '$10k: off the phone — machine, redundant storage, hosting, finish hash scan, inventory archive, company and payment rails.',
+      '$50k: + hosted product and safe demos, delivery capacity, security and licensing paperwork, measured CGC tests.',
+      '$100k: + redundancy and monitoring, contract delivery and sales, licensing packages, a year of runway.',
+      'Allocation: 35% cloud/productization, 25% hardware/storage, 25% delivery, 15% foundations.','',
+      'FIRST 90 DAYS',
+      '1-30 survive: backup proven, scans finished, secrets/provenance checked.',
+      '31-60 productize: hosted audit, company, contracts, payment rails.',
+      '61-90 prove: published CGC pass/fail tests, pilots delivered, public progress report.','',
+      'WHY ROBERT',
+      'No team, no funding, no development machine. Android kills and 98%-full storage became checkpointed scans, idempotent restarts, owner gates, and real-count dashboards. No excuses is the operating history.','',
+      'Contact: rbevell97@gmail.com · https://www.linkedin.com/in/robert-bevell-a5718a456/'
+    ].join('\n'));
+  });
+  render();
 })();
 
 document.getElementById('copyBtn').addEventListener('click',function(){
