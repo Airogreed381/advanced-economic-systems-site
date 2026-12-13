@@ -492,6 +492,24 @@
   .saas-card .proof-line{margin-top:auto;padding-top:16px;font-family:"IBM Plex Mono",monospace;font-size:.74rem;line-height:1.55;color:var(--red2)}
   .saas-state{align-self:flex-start;font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:600;letter-spacing:.09em;border:1px solid var(--red);color:var(--red2);padding:6px 9px}
   .saas-card.funded .saas-state{border-color:var(--line2);color:var(--muted)}
+  /* Current accomplishments — what is already done, first */
+  .wins{display:grid;gap:1px;background:var(--line2);border:1px solid var(--line2)}
+  @media(min-width:760px){.wins{grid-template-columns:1fr 1fr}}
+  .win{background:var(--panel);padding:24px 22px;display:flex;flex-direction:column;min-width:0}
+  .win.hot{background:radial-gradient(340px 180px at 0% 0%,rgba(255,46,46,.16),transparent 70%),var(--panel)}
+  .win .big{font-family:"IBM Plex Mono",monospace;font-size:clamp(1.65rem,5vw,2.35rem);font-weight:600;letter-spacing:-.04em;color:#fff;line-height:1;margin:14px 0 4px}
+  .win .big small{font-size:.85rem;color:var(--red2);letter-spacing:0}
+  .win h3{font-size:1.02rem;margin:8px 0 8px}
+  .win p{margin:0;color:var(--muted);font-size:.93rem}
+  .win p strong{color:#fff}
+  .win .go{margin-top:auto;padding-top:16px}
+  .win .go a{font-family:"IBM Plex Mono",monospace;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-decoration:none}
+  .win .go a:hover{text-decoration:underline}
+  .not-yet{display:grid;gap:10px;margin-top:18px;border:1px dashed var(--line2);padding:20px 22px}
+  @media(min-width:860px){.not-yet{grid-template-columns:190px minmax(0,1fr);gap:24px;align-items:start}}
+  .not-yet h3{font-size:.98rem;color:var(--red2)}
+  .not-yet p{margin:0;color:var(--muted);font-size:.93rem}
+  .not-yet strong{color:#fff}
   @media print{
     header,.ctas,.tabs,.roster-tools,.intel-controls,.bot-toggle,.preset-row,#copyBtn{display:none!important}
     body{background:#fff;color:#111} section{padding:28px 0}
@@ -505,7 +523,7 @@
   <div class="wrap nav">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span>Advanced Economic Systems<small>AES · AIROGREEDS · MythOS</small></span></a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#judges">For judges</a><a href="#criteria">Criteria</a><a href="#demo">Working demo</a><a href="#build">Proof</a><a href="#saas">SaaS</a><a href="#cgc">CGC R&amp;D</a><a href="#funds">Use of funds</a><a href="#colony">Colony</a><a href="#offers">Offers</a>
+      <a href="#accomplishments">Accomplishments</a><a href="#criteria">Criteria</a><a href="#demo">Working demo</a><a href="#build">Proof</a><a href="#saas">SaaS</a><a href="#cgc">CGC R&amp;D</a><a href="#funds">Use of funds</a><a href="#colony">Colony</a><a href="#offers">Offers</a>
     </nav>
     <a class="btn" href="#contact">Contact</a>
   </div>
@@ -522,8 +540,8 @@
           <h1>One phone. One owner. <em>A fractal colony of software.</em></h1>
           <p class="lede"><strong style="color:#fff">What I built:</strong> Advanced Economic Systems (AES) — AIROGREEDS and MythOS — an owner-governed software estate of <strong style="color:#fff">9 services, 269,235 files, 30,984 scripts, and 466 databases</strong>, designed and operated solo by Robert Bevell, AI-assisted, in Termux on one Android phone. <strong style="color:#fff">Why it matters:</strong> the first product is one narrow wedge — an independent codebase snapshot audit — built by measuring this estate first. Cited research and scoped licensing are secondary routes, not three simultaneous startups.</p>
           <div class="ctas">
-            <a class="btn" href="#demo">Run the working audit</a>
-            <a class="btn ghost" href="#criteria">Every fund criterion</a>
+            <a class="btn" href="#accomplishments">Current accomplishments</a>
+            <a class="btn ghost" href="#demo">Run the working audit</a>
             <a class="btn ghost" href="#funds">What $10k / $50k / $100k does</a>
           </div>
           <p class="hero-note"><strong>~35 GB combined estate:</strong> 15.03 GB live in Termux and verified by scan, plus 20 GB on an external hard drive — owner-reported, inventory pending, and never mixed into the scanned counts.</p>
@@ -539,6 +557,88 @@
     </div>
   </div>
 
+
+  <!-- CURRENT ACCOMPLISHMENTS -->
+  <section id="accomplishments" class="alt">
+    <div class="wrap">
+      <div class="head">
+        <span class="coord">CURRENT ACCOMPLISHMENTS · AS OF DEC 12, 2026</span>
+        <h2>Not a roadmap. <em>Already built.</em></h2>
+        <p class="lede">What one owner has already finished, before any funding — pushed to the front, with the status of each item printed on it. <strong style="color:#fff">Live</strong> means public on this domain now. <strong style="color:#fff">Checked</strong> means measured on the phone on December 12, 2026, not 24/7 telemetry. Catalogued is never dressed up as tested, and revenue is still $0.</p>
+      </div>
+
+      <div class="wins" aria-label="Current accomplishments">
+        <article class="win hot">
+          <span class="saas-state">LIVE PUBLIC NOW</span>
+          <div class="big">.tech <small>HTTPS</small></div>
+          <h3>The estate has a public home</h3>
+          <p><a href="https://advancedeconomicsystems.tech">advancedeconomicsystems.tech</a> registered and live as the main public website — HTTPS enforced, www redirecting to the main address. The full product and project home, not a landing page or a redirect.</p>
+          <div class="go"><a href="#criteria">ELIGIBILITY, IN FULL →</a></div>
+        </article>
+
+        <article class="win hot">
+          <span class="saas-state">CHECKED · DEC 12, 2026</span>
+          <div class="big">9 / 9 <small>services</small></div>
+          <h3>Nine services, all healthy in the check</h3>
+          <p>Command Centre (:8000), Capability Marketplace (:8011), M-COM (:8012), OMNI (:8013), and <strong>five commercial stages</strong> (:8014–:8018) — records, qualification, revenue ops, read-only audit mesh, launch &amp; delivery. All local-only and owner-gated; a health response is not a full functional or security test.</p>
+          <div class="go"><a href="#build">SEE THE NINE →</a></div>
+        </article>
+
+        <article class="win">
+          <span class="saas-state">SCANNED · COMPLETE</span>
+          <div class="big">269,235 <small>files</small></div>
+          <h3>The whole live estate, measured</h3>
+          <p>Complete metadata scan of the raw Termux tree: <strong>15.03 GB, 68,655 directories, 1,025 top-level entries, 30,984 scripts, 466 databases</strong>, and a 5.33 GB fractal colony tree — built solo, AI-assisted, on one Android phone. Duplicates, snapshots, caches, and tooling are not yet excluded, so this is not a count of original code.</p>
+          <div class="go"><a href="#build">METHOD &amp; EXCLUSIONS →</a></div>
+        </article>
+
+        <article class="win">
+          <span class="saas-state">CHECKPOINTED · ~90%</span>
+          <div class="big">242,591 <small>hash-checked</small></div>
+          <h3>Byte-for-byte integrity, kill-proof</h3>
+          <p>SHA-256 scanning checkpointed per file, so an Android background kill loses no progress and the scan resumes where it stopped. The remaining ~10% is stated, not rounded away — the same discipline the audit product sells.</p>
+          <div class="go"><a href="#demo">RUN THE TRIAGE →</a></div>
+        </article>
+
+        <article class="win">
+          <span class="saas-state">LIVE PUBLIC NOW · BROWSER</span>
+          <div class="big">1 <small>working tool</small></div>
+          <h3>Software judges can run, not a mockup</h3>
+          <p>The <strong>AES Snapshot Audit triage</strong> on this page turns any estate census into findings, ranked actions, and a downloadable report — method and limits printed beside it, nothing typed sent or stored. Beside it: a searchable 23-card bot roster and a 21-agent role comparison.</p>
+          <div class="go"><a href="#demo">RUN IT NOW →</a></div>
+        </article>
+
+        <article class="win">
+          <span class="saas-state">CATALOGUED · LOCAL</span>
+          <div class="big">5,000 <small>+ 567 records</small></div>
+          <h3>Capability and agents, organized</h3>
+          <p>5,000 Capability Marketplace <strong>catalog entries</strong> and 567 agent <strong>records</strong> across 8 workstreams, with dashboards populated with real estate counts instead of demo data. Entries and records — not 5,000 tested products or 567 live processes.</p>
+          <div class="go"><a href="#bots">THE ROSTER →</a></div>
+        </article>
+
+        <article class="win">
+          <span class="saas-state">BUILT · GOVERNANCE</span>
+          <div class="big">CGC <small>4 types</small></div>
+          <h3>Nothing skips the gate</h3>
+          <p>Creator proposes, Governor permits, Critic tests, Coordinator routes — over owner-approval gates, a read-only audit mesh, idempotent restarts, and external and financial execution kept <strong>off</strong> until the owner turns it on deliberately. An R&amp;D loop, with no benchmark scores claimed.</p>
+          <div class="go"><a href="#cgc">THE FOUR TYPES →</a></div>
+        </article>
+
+        <article class="win">
+          <span class="saas-state">MARKET · IN MOTION</span>
+          <div class="big">1,003 <small>targets mapped</small></div>
+          <h3>Commercialization already running</h3>
+          <p>International buyers, agencies, programs, and marketplaces researched and tracked; outreach conducted with bounces and opt-outs suppressed; <strong>buyer replies in and a 15-minute buyer meeting booked for December 15, 2026</strong>. Fixed-scope pilot offers and an email-stripped Market Map are ready. Targets and replies are not customers.</p>
+          <div class="go"><a href="#offers">THE OFFERS →</a></div>
+        </article>
+      </div>
+
+      <div class="not-yet">
+        <h3>Still to earn — 100%</h3>
+        <p><strong>$0 revenue.</strong> No customers, subscribers, or hosted multi-tenant SaaS yet. The hash scan has ~10% left, the 20 GB external archive is owner-reported with inventory pending (in no scanned count above), the live estate still sits on one phone Android can kill, and counts are self-measured with no third-party audit claimed. That list is exactly what funding removes first — <a href="#funds">itemized at $10k / $50k / $100k</a>.</p>
+      </div>
+    </div>
+  </section>
 
   <!-- FOR FUND JUDGES -->
   <section id="judges">
@@ -594,7 +694,7 @@
 
       <div class="intel-sub">
         <h3>Past the standard</h3>
-        <p class="lede">AI can generate software faster than anyone can trust it. The scarce layer is independent verification: what exists, what runs, what is duplicated, what is safe to sell. AES built that layer for its own 269,235-file estate first — then priced it for everyone else.</p>
+        <p class="lede">AI can generate software faster than anyone can trust it. The scarce layer is independent verification: what exists, what runs, what is duplicated, what is safe to sell. AES built that layer for its own 269,235-file estate first — then put proposed founding-pilot prices on it for everyone else; final pricing is Robert's decision before submission.</p>
       </div>
       <div class="beyond" aria-label="What AES provides beyond the fund standard">
         <div><span class="no">01</span><span><b>A tool judges can run.</b> The Snapshot Audit below calculates findings and exports a report, a transparent census triage only; the paid pilot inspects actual files under an agreed scope.</span></div>
@@ -602,7 +702,7 @@
         <div><span class="no">03</span><span><b>Security by boundary.</b> Private services stay on 127.0.0.1 with owner gates; the public product never exposes the phone.</span></div>
         <div><span class="no">04</span><span><b>A 90-day operating plan.</b> Dated outputs, measurable checks, and a risk register — not “build the MVP” after the check.</span></div>
         <div><span class="no">05</span><span><b>Governance research.</b> Creator, Governor, Critic, Coordinator — with funded, measured evaluations replacing role profiles.</span></div>
-        <div><span class="no">06</span><span><b>Revenue routes already mapped.</b> 1,003 international targets, fixed-price pilots, a packaged Market Map, and scoped code licensing.</span></div>
+        <div><span class="no">06</span><span><b>Revenue routes already mapped.</b> 1,003 international targets, pilots at proposed founding-pilot prices, a packaged Market Map, and scoped code licensing.</span></div>
         <div><span class="no">07</span><span><b>Honest zeros.</b> $0 revenue, 567 records rather than 567 live processes, illustrative renders labelled as imagery.</span></div>
         <div><span class="no">08</span><span><b>Built to survive.</b> Checkpointed scans and idempotent restarts proven under Android kills and 98%-full storage.</span></div>
       </div>
@@ -697,7 +797,7 @@
             </div>
             <div class="bar-row"><div class="labels"><span>Byte-for-byte SHA-256 integrity scan</span><b>242,591 / 269,235 · ~90%</b></div><div class="track"><div class="fill" style="width:90%"></div></div></div>
             <div class="bar-row"><div class="labels"><span>Colony share of the live estate</span><b>5.33 GB of 15.03 GB</b></div><div class="track"><div class="fill" style="width:35%"></div></div></div>
-            <div class="bar-row"><div class="labels"><span>Capability Marketplace catalog</span><b>5,000 capabilities</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+            <div class="bar-row"><div class="labels"><span>Capability Marketplace catalog</span><b>5,000 catalog entries</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
             <div class="bar-row"><div class="labels"><span>International market map</span><b>1,003 named targets</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
             <p class="fineprint">Counts come from the estate's own metadata scan and health checks — self-measured, not independently audited. The file census is the raw live Termux tree: it has not yet excluded duplicates, snapshots, caches, tooling, or dependencies, so it is not a count of original, unique, or production code. The integrity scan resumes in checkpointed batches; ~90% (242,591 files) is where it honestly stands. The 20 GB external hard drive is owner-reported and not yet inventoried, so none of its files are counted here; the combined estate is ~35 GB.</p>
           </div>
@@ -709,7 +809,7 @@
             <div class="kpis">
               <div class="kpi"><b>5</b><span>Commercial stages</span><span class="delta">:8014–:8018 · records → delivery</span></div>
               <div class="kpi"><b>1,003</b><span>Market targets mapped</span><span class="delta">multiple regions &amp; lanes</span></div>
-              <div class="kpi"><b>3</b><span>Pilot offers ready</span><span class="delta">fixed price</span></div>
+              <div class="kpi"><b>3</b><span>Pilot offers drafted</span><span class="delta">proposed prices</span></div>
               <div class="kpi"><b>$0</b><span>Revenue to date</span><span class="delta">pre-revenue, on the record</span></div>
             </div>
             <div style="margin-top:16px">
@@ -760,7 +860,7 @@
 
       <div class="grid cols3" aria-label="SaaS wedge in three stages">
         <article class="card featured"><span class="num">NOW · PUBLIC</span><h3>Run the triage</h3><p>The Snapshot Audit on this page runs in the browser, shows its method and limits, and exports a report. It does not read files or send typed data anywhere.</p><div class="ctas"><a class="btn" href="#demo">Run it</a></div></article>
-        <article class="card"><span class="num">NOW · OPERATOR-LED</span><h3>Fixed-scope pilot</h3><p>The $495 pilot on this page is a human-delivered, agreed-scope audit — not a subscription and not sold yet. Scope, access, confidentiality, and terms are agreed in writing first.</p><div class="ctas"><a class="btn ghost" href="#offers">See the pilot</a></div></article>
+        <article class="card"><span class="num">NOW · OPERATOR-LED</span><h3>Fixed-scope pilot</h3><p>The audit pilot on this page, at a proposed founding-pilot price of $495 (final pricing is Robert's decision before submission), is a human-delivered, agreed-scope audit — not a subscription and not sold yet. Scope, access, confidentiality, and terms are agreed in writing first.</p><div class="ctas"><a class="btn ghost" href="#offers">See the pilot</a></div></article>
         <article class="card"><span class="num">FUNDED · NOT YET BUILT</span><h3>Hosted audit workspace</h3><p>Accounts, isolation, customer-data handling, billing, and hosted delivery are funded work to design, test, and review — not current capabilities, and no subscription price is set.</p><div class="ctas"><a class="btn ghost" href="#funds">What funding buys</a></div></article>
       </div>
 
@@ -797,7 +897,7 @@
       </div>
       <div class="ledger" style="margin-top:20px" aria-label="SaaS evidence and funded work">
         <div class="ledger-row"><h3>Evidence today</h3><p><strong>Working browser triage, dated local health checks, checkpointed hashes, and owner gates.</strong> Self-measured, with raw counts, exclusions, and $0 printed — no third-party audit is claimed.</p><span class="state">INSPECTABLE</span></div>
-        <div class="ledger-row"><h3>First sale to earn</h3><p>A fixed-scope <strong>$495 Codebase Snapshot Audit pilot</strong>, delivered by the operator under written terms. It has not sold yet.</p><span class="state pending">NOT SOLD YET</span></div>
+        <div class="ledger-row"><h3>First sale to earn</h3><p>A fixed-scope <strong>Codebase Snapshot Audit pilot at a proposed founding-pilot price of $495</strong>, delivered by the operator under written terms. It has not sold yet; final pricing is Robert's decision before submission.</p><span class="state pending">NOT SOLD YET</span></div>
         <div class="ledger-row"><h3>Funded SaaS work</h3><p>Hosted workspace, accounts, isolation, customer-data rules, tests, security review, backups, monitoring, and billing — <strong>only after the foundations, and before customer code is accepted</strong>.</p><span class="state pending">NOT YET BUILT</span></div>
       </div>
     </div>
@@ -817,7 +917,7 @@
           <p class="does">Generates plans, code, variants, and strategies.</p>
           <dl>
             <div><dt>STRENGTH</dt><dd>Idea generation and script creation; turning a capability gap into a candidate.</dd></div>
-            <div><dt>ESTATE COUNTERPART</dt><dd>Skill Forge, Bot = Node, and Autonomous Evolution — above 30,984 scripts and 5,000 catalogued capabilities.</dd></div>
+            <div><dt>ESTATE COUNTERPART</dt><dd>Skill Forge, Bot = Node, and Autonomous Evolution — above 30,984 scripts and 5,000 catalog entries.</dd></div>
             <div><dt>R&amp;D FOCUS</dt><dd>Prompt-to-script synthesis, reusable templates, and owner-directed variation.</dd></div>
             <div><dt>WATCH RISK</dt><dd>Overgeneration and redundancy — more files are not automatically more capability.</dd></div>
           </dl>
@@ -912,15 +1012,15 @@
       <div class="faq">
         <details><summary>Is the build real, or is this a mockup?</summary><p>Real. Nine local services (ports 8000, 8011–8018) returned healthy on December 12, 2026, and the counts come from the estate's own metadata scan: 269,235 files, 15.03 GB, 30,984 scripts, 466 databases, a 5.33 GB fractal colony tree. Those counts cover the live Termux estate only; the 20 GB external drive is owner-reported and excluded (~35 GB combined). The sketches are architecture diagrams and the agent renders are illustrative imagery, not photos or specifications — the red as-is panels beside each layer carry the facts.</p></details>
         <details><summary>Who built it?</summary><p>Robert Bevell, solo, in Arkansas — AI-assisted and owner-directed. That is stated plainly because code buyers and judges deserve to know exactly what they are looking at. <a href="https://www.linkedin.com/in/robert-bevell-a5718a456/" target="_blank" rel="noopener">LinkedIn profile</a>.</p></details>
-        <details><summary>Why is revenue $0?</summary><p>Because that is the truth today. The estate spent its life being built; commercialization — five commercial stages, the 1,003-target market map, fixed-price pilots — is the current push. This page will be updated when the number changes.</p></details>
+        <details><summary>Why is revenue $0?</summary><p>Because that is the truth today. The estate spent its life being built; commercialization — five commercial stages, the 1,003-target market map, pilots at proposed founding-pilot prices — is the current push. This page will be updated when the number changes.</p></details>
         <details><summary>Why can't judges click into the nine live services?</summary><p>Because they run on a personal phone, on 127.0.0.1, behind owner-approval gates — exposing them would be a security failure, not a demo. Judges get the working <a href="#demo">Snapshot Audit</a>, the searchable roster, the agent comparison, and a dated verified snapshot instead. A hosted, safely separated demo is a funded days-31–60 output.</p></details>
         <details><summary>Is AES a SaaS today?</summary><p>No. There is a working public audit triage and local audit machinery on one phone, but no hosted multi-tenant product, subscribers, authenticated accounts, subscription billing, or customer code upload — and revenue is $0. The <a href="#saas">SaaS capabilities</a> section separates what exists now from funded work that would need tests, isolation, data-handling decisions, and a security review before customer use.</p></details>
-        <details><summary>What is the actual product?</summary><p>One narrow wedge first: independent verification for software estates — the $495 Codebase Snapshot Audit, backed by cited research briefs and scoped code licensing. The colony is the machinery and the first proof; the audit is what a customer buys.</p></details>
+        <details><summary>What is the actual product?</summary><p>One narrow wedge first: independent verification for software estates — the Codebase Snapshot Audit at a proposed founding-pilot price of $495 (final pricing is Robert's decision before submission), backed by cited research briefs and scoped code licensing. The colony is the machinery and the first proof; the audit is what a customer buys.</p></details>
         <details><summary>Are the agent intelligence scores measurements?</summary><p>No, and the page says so where they appear. They are role-based profiles showing how central each dimension is to an agent's job. Funded work replaces profiles with CGC acceptance tests and published pass / fail results.</p></details>
         <details><summary>Is 269,235 files just bloat — caches, copies, and snapshots?</summary><p>Partly, and the page no longer asks you to guess. It is the raw census of the live Termux tree, before duplicates, snapshots, caches, tooling, and dependencies are excluded. It proves scale and the need for verification; it does not prove 269,235 original or useful files. Finishing the hash scan and publishing the deduplicated, provenance-checked count is a funded days-1–30 output — even if that number is much smaller.</p></details>
         <details><summary>What independent verification exists?</summary><p>None is claimed. Counts are self-measured from the estate's own scans and health checks, the dashboard above is a recreated summary rather than a screenshot, and there is no public repository, customer reference, or third-party security audit yet. That is exactly why the method, date, exclusions, and $0 are printed — and why funded work starts with backups, finished hashes, and published pass / fail tests a judge can re-check.</p></details>
-        <details><summary>Why would anyone pay, and who is it for?</summary><p>The narrow first customer is an owner of a sprawling solo or AI-assisted codebase who needs to know what exists, what is duplicated, and what is safe to migrate, license, or sell — before a buyer asks. That is the $495 pilot. Agencies and research buyers are secondary routes. No one has paid yet, no market size is invented here, and some code buyers' criteria already rule this estate out; the audit exists because that trust gap is real.</p></details>
-        <details><summary>Can I license code or hire the estate?</summary><p>Yes. Pilot audits and research briefs are <a href="#offers">fixed-price below</a>, and non-exclusive code licensing is open per provenance-checked subset. Email <a href="mailto:rbevell97@gmail.com">rbevell97@gmail.com</a> with what you need.</p></details>
+        <details><summary>Why would anyone pay, and who is it for?</summary><p>The narrow first customer is an owner of a sprawling solo or AI-assisted codebase who needs to know what exists, what is duplicated, and what is safe to migrate, license, or sell — before a buyer asks. That is the audit pilot, at a proposed founding-pilot price of $495; final pricing is Robert's decision before submission. Agencies and research buyers are secondary routes. No one has paid yet, no market size is invented here, and some code buyers' criteria already rule this estate out; the audit exists because that trust gap is real.</p></details>
+        <details><summary>Can I license code or hire the estate?</summary><p>Yes. Pilot audits and research briefs are <a href="#offers">listed below at proposed founding-pilot prices</a> — final pricing is Robert's decision before submission — and non-exclusive code licensing is open per provenance-checked subset. Email <a href="mailto:rbevell97@gmail.com">rbevell97@gmail.com</a> with what you need.</p></details>
       </div>
     </div>
   </section>
@@ -946,9 +1046,9 @@
       <div class="timeline" aria-label="How the estate got here">
         <div class="step"><span class="n"><span>1</span></span><div><h3>The colony grows</h3><p>AES, AIROGREEDS, and MythOS accumulate in Termux — eventually 269,235 files, 30,984 scripts, 466 databases, and a 5.33 GB fractal colony tree on one phone, with 20 GB more on an external drive.</p></div></div>
         <div class="step"><span class="n"><span>2</span></span><div><h3>Services come online</h3><p>Command Centre (:8000), Marketplace (:8011), M-COM (:8012), OMNI (:8013), then Commercial Stages 1–5 (:8014–:8018): records, qualification, revenue ops, audit mesh, launch &amp; delivery.</p></div></div>
-        <div class="step"><span class="n"><span>3</span></span><div><h3>Real data, past demo</h3><p>Every dashboard populated with verified estate data — 5,000 marketplace capabilities, live health probes, honest zeros where the answer is zero.</p></div></div>
+        <div class="step"><span class="n"><span>3</span></span><div><h3>Real data, past demo</h3><p>Every dashboard populated with verified estate data — 5,000 marketplace catalog entries, live health probes, honest zeros where the answer is zero.</p></div></div>
         <div class="step"><span class="n"><span>4</span></span><div><h3>The market, mapped</h3><p>1,003 international buyers, agencies, programs, and marketplaces researched and tracked. Outreach running, replies coming in, suppression list respected.</p></div></div>
-        <div class="step"><span class="n"><span>5</span></span><div><h3>Now: first revenue</h3><p>Fixed-price pilots, the Market Map product, and code licensing — plus this public home for the colony. Funding accelerates hosting, hardware, and delivery capacity.</p></div></div>
+        <div class="step"><span class="n"><span>5</span></span><div><h3>Now: first revenue</h3><p>Pilots at proposed founding-pilot prices, the Market Map product, and code licensing — plus this public home for the colony. Funding accelerates hosting, hardware, and delivery capacity.</p></div></div>
       </div>
     </div>
   </section>
@@ -976,7 +1076,7 @@
               <div><dt>CODE &amp; DATA</dt><dd><strong>30,984 scripts</strong> · <strong>466 databases</strong> · 5.33 GB fractal colony tree</dd></div>
               <div><dt>SERVICES</dt><dd><strong>9 local services</strong> — :8000 and :8011–:8018, all healthy in the Dec 12, 2026 check</dd></div>
               <div><dt>AGENTS</dt><dd><strong>567 agent records</strong> across 8 workstreams — records, not 567 live processes</dd></div>
-              <div><dt>CAPABILITY</dt><dd><strong>5,000 catalogued capabilities</strong> in the Capability Marketplace</dd></div>
+              <div><dt>CAPABILITY</dt><dd><strong>5,000 catalog entries</strong> in the Capability Marketplace</dd></div>
               <div><dt>INTEGRITY</dt><dd>SHA-256 hash scan <strong>242,591 / 269,235 · ~90%</strong>, checkpointed per file</dd></div>
               <div><dt>GOVERNANCE</dt><dd>Owner approval gates · local-only services · external and financial execution <strong>off</strong></dd></div>
               <div><dt>REVENUE</dt><dd><strong>$0 to date</strong> — pre-revenue, stated on the board instead of hidden under it</dd></div>
@@ -1044,7 +1144,7 @@
           <div class="nodes c3 w3">
             <article class="node"><div class="tri"></div><h3>Bot = Node Estate</h3><div class="role">Execute · Specialize · Collaborate</div>
               <p>Every bot is a node; every node carries skills, tools, local learning, and evidence generation.</p>
-              <div class="asis"><b>AS-IS</b><strong>30,984 scripts</strong> and <strong>1,025 top-level entries</strong> in the live estate, catalogued as <strong>5,000 capabilities</strong> in the Capability Marketplace (:8011).</div></article>
+              <div class="asis"><b>AS-IS</b><strong>30,984 scripts</strong> and <strong>1,025 top-level entries</strong> in the live estate, catalogued as <strong>5,000 catalog entries</strong> in the Capability Marketplace (:8011).</div></article>
             <article class="node"><div class="tri"></div><h3>Callable Runtime</h3><div class="role">Allowlist tools · Critic · Validator · Gated execution</div>
               <p>Capability is only real when it can be called — safely, through an allowlist, with a critic watching.</p>
               <div class="asis"><b>AS-IS</b><strong>9 local services</strong> on ports <strong>8000, 8011–8018</strong>, all returning healthy on Dec 12, 2026. Local-only, owner-governed, never exposed directly to the public internet.</div></article>
@@ -1146,7 +1246,7 @@
             <div class="row"><dt>Databases</dt><dd>466</dd></div>
             <div class="row"><dt>Local services</dt><dd>9</dd></div>
             <div class="row"><dt>Agent records</dt><dd>567</dd></div>
-            <div class="row"><dt>Capabilities</dt><dd>5,000</dd></div>
+            <div class="row"><dt>Catalog entries</dt><dd>5,000</dd></div>
             <div class="row"><dt>SHA-256 hash scan</dt><dd>242,591<small>~90% of 269,235</small></dd></div>
             <div class="row"><dt>Governance</dt><dd>Local-only<small>owner-governed</small></dd></div>
             <div class="row"><dt>External execution</dt><dd>Off<small>financial execution off too</small></dd></div>
@@ -1165,7 +1265,7 @@
           <div class="roster-counts" aria-label="Roster totals">
             <div><b>23</b><span>roster cards</span></div>
             <div><b>567</b><span>agent records</span></div>
-            <div><b>5,000</b><span>capabilities</span></div>
+            <div><b>5,000</b><span>catalog entries</span></div>
           </div>
         </div>
         <div class="roster-tools">
@@ -1179,7 +1279,7 @@
         <div class="bot-grid" id="botGrid"></div>
         <div class="bot-empty" id="botEmpty" hidden>No node matches that search. Clear the search or choose another layer.</div>
       </div>
-      <p class="fineprint">Honest scale: 567 is the number of one-drop agent records across 8 workstreams, not 567 processes running at once on one phone. The 5,000 capabilities are catalogued marketplace entries. Colony-node cards describe the architecture and its verified estate counterpart; service cards are the nine local systems checked on December 12, 2026.</p>
+      <p class="fineprint">Honest scale: 567 is the number of one-drop agent records across 8 workstreams, not 567 processes running at once on one phone. The 5,000 are marketplace catalog entries, not tested products. Colony-node cards describe the architecture and its verified estate counterpart; service cards are the nine local systems checked on December 12, 2026.</p>
     </div>
   </section>
 
@@ -1259,7 +1359,7 @@
               <div class="row"><dt>Local services</dt><dd>9 · :8000, :8011–:8018</dd></div>
               <div class="row"><dt>Agent records</dt><dd>567</dd></div>
               <div class="row"><dt>Workstreams</dt><dd>8</dd></div>
-              <div class="row"><dt>Catalogued capabilities</dt><dd>5,000</dd></div>
+              <div class="row"><dt>Catalog entries</dt><dd>5,000</dd></div>
               <div class="row"><dt>International targets mapped</dt><dd>1,003</dd></div>
               <div class="row"><dt>Live processes claimed</dt><dd>9 services, not 567</dd></div>
               <div class="row"><dt>Intelligence tests run</dt><dd>None — role profile only</dd></div>
@@ -1328,37 +1428,37 @@
       <div class="head">
         <span class="coord">CONTROLLED PROMOTION · FOR CUSTOMERS</span>
         <h2>Start with a sample. <em>Then one fixed-scope pilot.</em></h2>
-        <p class="lede">The colony promotes nothing unproven — and neither should you. Founding-pilot pricing while the estate is pre-revenue — these pilots have not sold yet, so there are no crossed-out “was” prices. Scope, access, confidentiality, turnaround, and payment terms are agreed in writing before work; nothing is charged on this page. One operator, so pilots are taken a few at a time.</p>
+        <p class="lede">The colony promotes nothing unproven — and neither should you. The $349 / $495 / $750 below are proposed founding-pilot prices; final pricing is Robert's decision before submission — not live, approved, or settled fixed prices. These pilots have not sold yet, so there are no crossed-out “was” prices. Scope, access, confidentiality, turnaround, and payment terms are agreed in writing before work; nothing is charged on this page. One operator, so pilots are taken a few at a time.</p>
       </div>
       <div class="grid cols3">
         <article class="card">
           <span class="num">01 · MEASURE</span>
           <h3>Codebase Snapshot Audit</h3>
           <p>A clear-eyed inventory of what you actually have — before you sell it, license it, migrate it, or fund it.</p>
-          <div class="price">$495 <small>pilot</small></div><p class="anchor">larger scopes quoted after the census</p>
+          <div class="price">$495 <small>proposed pilot</small></div><p class="anchor">proposed founding-pilot price · larger scopes quoted after the census</p>
           <ul><li>48–72 hours for agreed pilot scope, from usable access</li><li>File, script &amp; database census</li><li>Duplicate and storage-risk findings</li><li>Plain-English report you can forward</li></ul>
-          <a class="btn ghost" href="mailto:rbevell97@gmail.com?subject=Codebase%20Snapshot%20Audit%20%E2%80%94%20%24495%20pilot">Start an audit</a>
+          <a class="btn ghost" href="mailto:rbevell97@gmail.com?subject=Codebase%20Snapshot%20Audit%20%E2%80%94%20proposed%20%24495%20pilot">Start an audit</a>
         </article>
         <article class="card featured">
           <span class="badge">FOR AGENCIES</span>
           <h3>White-Label Research Brief</h3>
-          <p>Every client question your team answers slowly — or guesses at — is a renewal quietly at risk. A cited, client-ready brief under your brand, first one at pilot price, no retainer required.</p>
-          <div class="price">$750 <small>first brief</small></div><p class="anchor">no retainer sold or required</p>
+          <p>Every client question your team answers slowly — or guesses at — is a renewal quietly at risk. A cited, client-ready brief under your brand, first one at the proposed founding-pilot price, no retainer required.</p>
+          <div class="price">$750 <small>proposed first brief</small></div><p class="anchor">proposed founding-pilot price · no retainer sold or required</p>
           <ul><li>Sources cited, claims checked</li><li>Delivered ready to rebrand</li><li>Market, competitor, or buyer research</li><li>One revision round included</li></ul>
-          <a class="btn" href="mailto:rbevell97@gmail.com?subject=White-Label%20Research%20Brief%20%E2%80%94%20%24750%20first%20brief">Commission a brief</a>
+          <a class="btn" href="mailto:rbevell97@gmail.com?subject=White-Label%20Research%20Brief%20%E2%80%94%20proposed%20%24750%20first%20brief">Commission a brief</a>
         </article>
         <article class="card">
           <span class="num">03 · LEARN</span>
           <h3>Cited BI Research Brief</h3>
           <p>Business-intelligence research on a market, company set, or opportunity — evidence first, opinion labelled.</p>
-          <div class="price">$349 <small>from</small></div><p class="anchor">fuller scopes quoted in writing</p>
+          <div class="price">$349 <small>proposed, from</small></div><p class="anchor">proposed founding-pilot price · fuller scopes quoted in writing</p>
           <ul><li>Named companies and routes</li><li>Material claims tied to sources; gaps labelled</li><li>What to do next, ranked</li><li>International coverage</li></ul>
-          <a class="btn ghost" href="mailto:rbevell97@gmail.com?subject=Cited%20BI%20Research%20Brief%20%E2%80%94%20from%20%24349">Ask a question</a>
+          <a class="btn ghost" href="mailto:rbevell97@gmail.com?subject=Cited%20BI%20Research%20Brief%20%E2%80%94%20proposed%2C%20from%20%24349">Ask a question</a>
         </article>
       </div>
       <div class="ladder" aria-label="Start small">
         <div class="rung"><b>STEP 1 · FREE</b><h3>See the work first</h3><p>Ask for the free sample Codebase Snapshot Audit — built from this estate's own verified numbers — or the free 25-row Market Map sample. No card, no call required.</p></div>
-        <div class="rung"><b>STEP 2 · PILOT</b><h3>One fixed-price proof</h3><p>A $349 cited brief, a $495 audit, or a $750 first white-label brief. Small enough to approve today, real enough to judge.</p></div>
+        <div class="rung"><b>STEP 2 · PILOT</b><h3>One pilot proof</h3><p>At proposed founding-pilot prices — a $349 cited brief, a $495 audit, or a $750 first white-label brief. Final pricing is Robert's decision before submission.</p></div>
         <div class="rung"><b>STEP 3 · FULL</b><h3>Only if it earned it</h3><p>Full-scope audits, a research retainer, the complete Market Map, or code licensing — priced after the pilot proves itself.</p></div>
       </div>
       <div class="ctas"><a class="btn" href="mailto:rbevell97@gmail.com?subject=Free%20sample%20%E2%80%94%20sample%20audit%20or%2025-row%20Market%20Map">Get a free sample</a></div>
@@ -1429,7 +1529,7 @@
 
 var SERVICES=[
   {p:"8000",n:"Estate Command Centre",d:"Live-local telemetry across the whole estate — service health, intelligence records, agent workstreams, and real commercial counts in one console.",s:"Telemetry · orchestration"},
-  {p:"8011",n:"Capability Marketplace",d:"The estate catalogued as capability entries: 5,000 catalog entries, not tested products, with opportunities, evidence, and services attached.",s:"5,000 capabilities"},
+  {p:"8011",n:"Capability Marketplace",d:"The estate catalogued as capability entries: 5,000 catalog entries, not tested products, with opportunities, evidence, and services attached.",s:"5,000 catalog entries"},
   {p:"8012",n:"M-COM Command Centre",d:"Prospects, opportunities, evidence, and approvals — owner-governed pipeline management for the commercial push.",s:"Live-local · owner-governed"},
   {p:"8013",n:"OMNI",d:"Cross-estate monitoring with live probes, so what is claimed running is what is actually running.",s:"Local probes · checked Dec 12"},
   {p:"8014",n:"Stage 1 — Core",d:"Records, approvals, and the ledger. The system of record everything else answers to.",s:"Records · approvals · ledger"},
@@ -1492,7 +1592,7 @@ var BOTS=[
  {n:"Shard",l:"Memory & promotion",r:"Bootstrap, recursion, generations, and continuity.",m:"9 services in the restart path",s:"Local · idempotent restart",d:"A restart script brings the local services back after Android kills Termux."},
  {n:"Controlled Promotion",l:"Memory & promotion",r:"Measure, learn, improve, preserve — then begin the next cycle.",m:"Architecture rule · owner gate",s:"Owner approval required",d:"Proven capability can enter the live colony; unproven capability does not. External and financial execution remains off until deliberately enabled."},
  {n:"Estate Command Centre",l:"Local services",r:"Telemetry and orchestration across services, intelligence, workstreams, and commercial counts.",m:":8000 · service bot",s:"Local Termux · verified Dec 12, 2026",d:"The owner console for the estate. This website shows a verified snapshot, not a live connection to the phone."},
- {n:"Capability Marketplace",l:"Local services",r:"The estate catalogued as capability, with opportunities, evidence, and services attached.",m:":8011 · 5,000 capabilities",s:"Local Termux · offline-capable",d:"A local catalog of 5,000 capability entries; being catalogued does not mean every entry is a separately running process."},
+ {n:"Capability Marketplace",l:"Local services",r:"The estate catalogued as capability, with opportunities, evidence, and services attached.",m:":8011 · 5,000 catalog entries",s:"Local Termux · offline-capable",d:"A local catalog of 5,000 catalog entries; being catalogued does not mean every entry is a separately running process."},
  {n:"M-COM Command Centre",l:"Local services",r:"Prospects, opportunities, evidence, notes, and approvals for the commercial push.",m:":8012 · owner-governed",s:"Local Termux · external execution off",d:"Pipeline management stays under owner control, with revenue honestly at $0 until a real payment lands."},
  {n:"OMNI",l:"Local services",r:"Cross-estate monitoring and live local probes when Termux is awake.",m:":8013 · monitoring bot",s:"Local Termux · verified Dec 12, 2026",d:"OMNI checks what is actually running locally. This public page does not receive or display its live feed."},
  {n:"Commercial Stage 1 — Core",l:"Local services",r:"Records, approvals, and the ledger: the system of record.",m:":8014 · records + ledger",s:"Local Termux · owner-governed",d:"The commercial stack answers to these records and approval gates. Financial execution is off."},
@@ -1501,7 +1601,7 @@ var BOTS=[
  {n:"Stage 4 — Audit Mesh",l:"Local services",r:"Read-only probes and readiness reporting across the other services.",m:":8017 · audit bot",s:"Local Termux · read-only",d:"Audits the estate without touching service data."},
  {n:"Stage 5 — Launch & Delivery",l:"Local services",r:"Pricing decisions, draft proposals, milestones, KPI baselines, and the go-live checklist.",m:":8018 · delivery bot",s:"Local Termux · owner-governed",d:"Deployed and verified December 12, 2026. Proposals remain draft-only until the owner approves sending."},
  {n:"One-Drop Agent Registry",l:"Agents & capabilities",r:"The catalogued agent population and its workstream assignments.",m:"567 agent records · 8 workstreams",s:"Records, not live processes",d:"Loaded here as the honest registry total. Individual private agent records stay in the local Command Centre."},
- {n:"Capability Catalog",l:"Agents & capabilities",r:"Scripts, systems, and estate functions organized as catalog entries — not each tested or sellable.",m:"5,000 capabilities · 30,984 scripts",s:"Catalogued · owner-governed",d:"The Marketplace catalog sits above 30,984 scripts and 1,025 top-level entries in the verified live estate."}
+ {n:"Capability Catalog",l:"Agents & capabilities",r:"Scripts, systems, and estate functions organized as catalog entries — not each tested or sellable.",m:"5,000 catalog entries · 30,984 scripts",s:"Catalogued · owner-governed",d:"The Marketplace catalog sits above 30,984 scripts and 1,025 top-level entries in the verified live estate."}
 ];
 (function(){
   var grid=document.getElementById('botGrid'), filters=document.getElementById('botFilters'),
@@ -1860,9 +1960,9 @@ var BOTS=[
       'https://advancedeconomicsystems.tech · Robert Bevell, Little Rock, Arkansas','',
       'ONE LINE',
       'A solo-built, AI-assisted software colony — 269,235 files, 30,984 scripts, 466 databases, 9 services healthy Dec 12, 2026 — built and operated from one Android phone, now selling the verification layer it built for itself: codebase audits, cited research, and scoped code licensing.','',
-      'WORKING BUILD (verified Dec 12, 2026)',
+      'CURRENT ACCOMPLISHMENTS (live public site; local estate checked Dec 12, 2026)',
       '- 9/9 local services healthy: Command Centre, Capability Marketplace, M-COM, OMNI, Commercial Stages 1-5 (:8000, :8011-:8018)',
-      '- 15.03 GB live estate scanned; 68,655 directories; 5.33 GB fractal colony; 5,000 capabilities; 567 agent records',
+      '- 15.03 GB live estate scanned; 68,655 directories; 5.33 GB fractal colony; 5,000 catalog entries; 567 agent records',
       '- SHA-256 integrity scan 242,591 / 269,235 (~90%), checkpointed per file',
       '- On the .tech site: working Snapshot Audit with report export, 23-card bot roster, 21-agent comparison, CGC governance R&D',
       '- 20 GB external archive is owner-reported and excluded from every scanned count (~35 GB combined)',
@@ -1873,9 +1973,9 @@ var BOTS=[
       '- Short fund-tailored deck accompanies the application; IP attestation is made in the signed application',
       '- Deadline Dec 15, 2026, 11:59 PM Pacific; decisions expected Jan 15, 2027','',
       'SAAS, HONESTLY',
-      'Not yet a hosted multi-tenant SaaS: no subscribers, authenticated accounts, subscription billing, or customer code upload; $0 revenue, private services local on one phone and not 24/7. Current wedge is the public Snapshot Audit triage plus local census, hash, qualification, audit-mesh, and approval-gate modules. Funded work would design and test accounts, isolation, customer-data retention/deletion, security review, backups, monitoring, and billing before customer code is accepted. No subscription price or demand is claimed; first sale to earn is the fixed-scope $495 pilot.','',
+      'Not yet a hosted multi-tenant SaaS: no subscribers, authenticated accounts, subscription billing, or customer code upload; $0 revenue, private services local on one phone and not 24/7. Current wedge is the public Snapshot Audit triage plus local census, hash, qualification, audit-mesh, and approval-gate modules. Funded work would design and test accounts, isolation, customer-data retention/deletion, security review, backups, monitoring, and billing before customer code is accepted. No subscription price or demand is claimed; first sale to earn is the fixed-scope audit pilot at a proposed founding-pilot price of $495 (final pricing is Robert\'s decision before submission).','',
       'TRACTION, HONESTLY',
-      'Buyer replies in, including detailed fit criteria; a 15-minute buyer meeting booked Dec 15, 2026; 1,003 international targets mapped; fixed-price pilots live ($349 / $495 / $750). No customers or revenue claimed.','',
+      'Buyer replies in, including detailed fit criteria; a 15-minute buyer meeting booked Dec 15, 2026; 1,003 international targets mapped; pilots at proposed founding-pilot prices ($349 / $495 / $750; final pricing is Robert\'s decision before submission — not live, approved, or settled fixed prices). No customers or revenue claimed.','',
       'USE OF FUNDS',
       '$10k: off the phone — machine, redundant storage, hosting, finish hash scan, inventory archive, company and payment rails.',
       '$50k: + hosted product and safe demos, delivery capacity, security and licensing paperwork, measured CGC tests.',
