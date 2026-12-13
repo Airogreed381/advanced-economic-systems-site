@@ -798,16 +798,16 @@
         <div class="dash-body">
           <div class="panel" id="p-overview">
             <div class="kpis">
-              <div class="kpi"><b>269,235</b><span>Files scanned</span><span class="delta">metadata scan complete</span></div>
+              <div class="kpi"><b>269,235</b><span>Files counted (metadata)</span><span class="delta">metadata scan complete</span></div>
               <div class="kpi"><b>15.03 GB</b><span>On-phone estate, self-measured Dec 12</span><span class="delta">68,655 directories</span></div>
               <div class="kpi"><b>5.33 GB</b><span>Fractal colony tree</span><span class="delta">largest single holding</span></div>
               <div class="kpi"><b>9 / 9</b><span>Services health-checked</span><span class="delta">all returned 200 · Dec 12, 2026</span></div>
             </div>
             <div class="bar-row"><div class="labels"><span>Byte-for-byte SHA-256 integrity scan</span><b>242,591 / 269,235 · ~90%</b></div><div class="track"><div class="fill" style="width:90%"></div></div></div>
-            <div class="bar-row"><div class="labels"><span>Colony share of the scanned estate</span><b>5.33 GB of 15.03 GB</b></div><div class="track"><div class="fill" style="width:35%"></div></div></div>
+            <div class="bar-row"><div class="labels"><span>Colony share of the counted estate</span><b>5.33 GB of 15.03 GB</b></div><div class="track"><div class="fill" style="width:35%"></div></div></div>
             <div class="bar-row"><div class="labels"><span>Capability Marketplace catalog</span><b>5,000 catalog entries</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
             <div class="bar-row"><div class="labels"><span>International market map</span><b>1,003 named targets</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
-            <p class="fineprint">Counts come from the estate's own metadata scan and health checks — self-measured, not independently audited. The file census is the raw on-phone Termux tree as scanned Dec 12, 2026: it has not yet excluded duplicates, snapshots, caches, tooling, or dependencies, so it is not a count of original, unique, or production code. The integrity scan resumes in checkpointed batches; ~90% (242,591 files) is where it honestly stands. The 20 GB external hard drive is owner-reported and not yet inventoried, so none of its files are counted here; the combined estate is ~35 GB.</p>
+            <p class="fineprint">Counts come from the estate's own metadata scan and health checks — self-measured, not independently audited. The file census is the raw on-phone Termux tree as counted Dec 12, 2026: it has not yet excluded duplicates, snapshots, caches, tooling, or dependencies, so it is not a count of original, unique, or production code. The integrity scan resumes in checkpointed batches; ~90% (242,591 files) is where it honestly stands. The 20 GB external hard drive is owner-reported and not yet inventoried, so none of its files are counted here; the combined estate is ~35 GB.</p>
           </div>
           <div class="panel" id="p-services" hidden>
             <div id="svcRows"></div>
@@ -841,11 +841,11 @@
           <p class="lede">How each number was obtained, and what it does not include. A judge should never have to guess which figures are measured.</p>
         </div>
         <div class="ledger" style="margin-top:20px" aria-label="Evidence index">
-          <div class="ledger-row"><h3>269,235 files · 15.03 GB</h3><p>Complete metadata scan of the raw on-phone Termux tree as scanned Dec 12, 2026: 68,655 directories, 1,025 top-level entries, 30,984 scripts, 466 databases, 5.33 GB fractal colony tree. <strong>Not</strong> lines of original code: duplicates, snapshots, caches, tooling, and dependencies are not yet excluded, and the scan is self-measured, not third-party audited.</p><span class="state">SCANNED</span></div>
+          <div class="ledger-row"><h3>269,235 files · 15.03 GB</h3><p>Complete metadata scan of the raw on-phone Termux tree as counted Dec 12, 2026: 68,655 directories, 1,025 top-level entries, 30,984 scripts, 466 databases, 5.33 GB fractal colony tree. <strong>Not</strong> lines of original code: duplicates, snapshots, caches, tooling, and dependencies are not yet excluded, and the scan is self-measured, not third-party audited.</p><span class="state">COUNTED</span></div>
           <div class="ledger-row"><h3>242,591 hash-checked</h3><p>Byte-for-byte SHA-256 scan, checkpointed per file so it resumes from its last checkpoint after an Android kill. <strong>~90% complete</strong>; the remaining ~10% is stated, not rounded away.</p><span class="state">CHECKPOINTED</span></div>
           <div class="ledger-row"><h3>9 / 9 services</h3><p>Local health checks on ports 8000 and 8011–8018, all returned 200 on Dec 12, 2026. That shows the services responded then — not full functional correctness, security, load capacity, or 24/7 availability. No public repository or third-party audit is claimed.</p><span class="state">HEALTH-CHECKED</span></div>
           <div class="ledger-row"><h3>5,000 · 567 · 1,003</h3><p>5,000 Marketplace <strong>catalog entries</strong> — a round catalog total, not 5,000 independently tested, unique, or sellable products; 567 agent <strong>records</strong> across 8 workstreams, not live processes or deployed agents; 1,003 researched targets, not contacts who agreed to anything.</p><span class="state">CATALOGUED</span></div>
-          <div class="ledger-row"><h3>20 GB external archive</h3><p>Owner-reported external hard drive, inventory pending. It appears only in the ~35 GB combined total and in <strong>no scanned count</strong> on this page.</p><span class="state pending">OWNER-REPORTED</span></div>
+          <div class="ledger-row"><h3>20 GB external archive</h3><p>Owner-reported external hard drive, inventory pending. It appears only in the ~35 GB combined total and in <strong>no census count</strong> on this page.</p><span class="state pending">OWNER-REPORTED</span></div>
           <div class="ledger-row"><h3>$0 revenue</h3><p>Ledger and revenue operations report zero because no payment has landed. Replies and a booked licensing meeting are interest only, not sales.</p><span class="state">ON THE RECORD</span></div>
         </div>
       </div>
@@ -887,7 +887,7 @@
         <article class="saas-card" data-saas="public"><span class="saas-state">PUBLIC NOW · BROWSER</span><h3>Report export</h3><p>The triage can be downloaded or copied as a plain-text report, and judges can download the one-pager. That is file export from this page — not a customer account or saved workspace.</p><div class="proof-line">DOWNLOAD / COPY · NO ACCOUNT</div></article>
         <article class="saas-card" data-saas="public"><span class="saas-state">PUBLIC NOW · BROWSER</span><h3>Searchable public interfaces</h3><p>A searchable 23-card roster and a 21-profile role comparison run on this site. They show the public interface layer; role profiles are not measured intelligence or benchmarks.</p><div class="proof-line">23 CARDS · 21 PROFILES · LABELLED LIMITS</div></article>
 
-        <article class="saas-card" data-saas="local"><span class="saas-state">LOCAL · CHECKED DEC 12 · ONE PHONE</span><h3>Estate census &amp; integrity scan</h3><p>The machinery behind the wedge: a metadata census of the raw on-phone tree as scanned Dec 12, 2026 and a checkpointed SHA-256 scan that resumes after Android kills Termux.</p><div class="proof-line">269,235 FILES · 242,591 HASH-CHECKED (~90%) · SELF-MEASURED</div></article>
+        <article class="saas-card" data-saas="local"><span class="saas-state">LOCAL · CHECKED DEC 12 · ONE PHONE</span><h3>Estate census &amp; integrity scan</h3><p>The machinery behind the wedge: a metadata census of the raw on-phone tree as counted Dec 12, 2026 and a checkpointed SHA-256 scan that resumes after Android kills Termux.</p><div class="proof-line">269,235 FILES · 242,591 HASH-CHECKED (~90%) · SELF-MEASURED</div></article>
         <article class="saas-card" data-saas="local"><span class="saas-state">LOCAL · CHECKED DEC 12 · :8017</span><h3>Read-only Audit Mesh</h3><p>Stage 4 is designed to probe the other local services and report readiness without touching their data when Termux is awake; checked Dec 12, 2026. A health response is not a full functional or security test.</p><div class="proof-line">READ-ONLY PROBES · CHECKED DEC 12, 2026</div></article>
         <article class="saas-card" data-saas="local"><span class="saas-state">LOCAL · CHECKED DEC 12 · :8015</span><h3>Qualification &amp; scoring</h3><p>When checked Dec 12, 2026, Stage 2 held inventory, asset scoring, eligibility checks, and learning outcomes recorded as validated internally for this estate — internal records, not customer data or independent validation.</p><div class="proof-line">INVENTORY · SCORING · ELIGIBILITY</div></article>
         <article class="saas-card" data-saas="local"><span class="saas-state">LOCAL · CHECKED DEC 12 · :8014</span><h3>Records, approvals &amp; ledger</h3><p>Stage 1 was the local system of record when checked Dec 12, 2026, with owner-approval gates by design. The ledger then recorded $0; financial execution is off.</p><div class="proof-line">OWNER-GATED · $0 REVENUE</div></article>
@@ -1018,14 +1018,14 @@
       </div>
 
       <div class="faq">
-        <details><summary>What was built and checked?</summary><p>Built locally and checked on Dec 12, 2026, within the limits stated here. Nine local services (ports 8000, 8011–8018) returned 200 in the December 12, 2026 health check, and the counts come from the estate's own metadata scan: 269,235 files, 15.03 GB, 30,984 scripts, 466 databases, a 5.33 GB fractal colony tree. Those counts cover the on-phone Termux estate as scanned Dec 12, 2026 only; the 20 GB external drive is owner-reported and excluded (~35 GB combined). The sketches are architecture diagrams and the agent renders are illustrative imagery, not photos or specifications — the red as-is panels beside each layer carry the facts.</p></details>
+        <details><summary>What was built and checked?</summary><p>Built locally and checked on Dec 12, 2026, within the limits stated here. Nine local services (ports 8000, 8011–8018) returned 200 in the December 12, 2026 health check, and the counts come from the estate's own metadata scan: 269,235 files, 15.03 GB, 30,984 scripts, 466 databases, a 5.33 GB fractal colony tree. Those counts cover the on-phone Termux estate as counted Dec 12, 2026 only; the 20 GB external drive is owner-reported and excluded (~35 GB combined). The sketches are architecture diagrams and the agent renders are illustrative imagery, not photos or specifications — the red as-is panels beside each layer carry the facts.</p></details>
         <details><summary>Who built it?</summary><p>Robert Bevell, solo, in Arkansas — AI-assisted and owner-directed. That is stated plainly because prospective code-licensing companies and judges deserve to know exactly what they are looking at. <a href="https://www.linkedin.com/in/robert-bevell-a5718a456/" target="_blank" rel="noopener">LinkedIn profile</a>.</p></details>
         <details><summary>Why is revenue $0?</summary><p>Because that is the truth today. The estate spent its life being built; commercialization — five commercial stages, the 1,003-target market map, pilots at proposed founding-pilot prices — is the current push. The $0 figure stands until a real payment is recorded and this page is updated.</p></details>
         <details><summary>Why can't judges click into the nine local services?</summary><p>Because they are local services on a personal phone, health-checked Dec 12, 2026 and not claimed running 24/7, on 127.0.0.1, behind owner-approval gates — exposing them would be a security failure, not a demo. Judges get the working <a href="#demo">Snapshot Audit</a>, the searchable roster, the agent comparison, and a dated self-measured snapshot instead. A hosted, safely separated demo is a funded days-31–60 output.</p></details>
         <details><summary>Is AES a SaaS today?</summary><p>No. There is a working public audit triage and local audit machinery on one phone, but no hosted multi-tenant product, subscribers, authenticated accounts, subscription billing, or customer code upload — and revenue is $0. The <a href="#saas">SaaS capabilities</a> section separates what exists now from funded work that would need tests, isolation, data-handling decisions, and a security review before customer use.</p></details>
         <details><summary>What is the actual product?</summary><p>One narrow wedge first: an operator-delivered evidence audit for software estates — the Codebase Snapshot Audit (not a third-party certification; AES's own proof counts are self-measured) at a proposed founding-pilot price of $495 (final pricing is Robert's decision), backed by cited research briefs and scoped code licensing. The colony is the machinery and the first proof; the audit is the proposed first purchase — no customer has bought it yet.</p></details>
         <details><summary>Are the agent intelligence scores measurements?</summary><p>No, and the page says so where they appear. They are role-based profiles showing how central each dimension is to an agent's job. Funded work would replace profiles with planned CGC acceptance tests and published pass / fail results.</p></details>
-        <details><summary>Is 269,235 files just bloat — caches, copies, and snapshots?</summary><p>Partly, and the page no longer asks you to guess. It is the raw census of the on-phone Termux tree as scanned Dec 12, 2026, before duplicates, snapshots, caches, tooling, and dependencies are excluded. It shows raw scale and the need for verification; it does not show 269,235 original or useful files. Finishing the hash scan and publishing the deduplicated, provenance-checked count is a funded days-1–30 output — even if that number is much smaller.</p></details>
+        <details><summary>Is 269,235 files just bloat — caches, copies, and snapshots?</summary><p>Partly, and the page no longer asks you to guess. It is the raw census of the on-phone Termux tree as counted Dec 12, 2026, before duplicates, snapshots, caches, tooling, and dependencies are excluded. It shows raw scale and the need for verification; it does not show 269,235 original or useful files. Finishing the hash scan and publishing the deduplicated, provenance-checked count is a funded days-1–30 output — even if that number is much smaller.</p></details>
         <details><summary>What independent verification exists?</summary><p>None is claimed. Counts are self-measured from the estate's own scans and health checks, the dashboard above is a recreated summary rather than a screenshot, and there is no public repository, customer reference, or third-party security audit yet. That is exactly why the method, date, exclusions, and $0 are printed — and why funded work starts with backups, finished hashes, and published pass / fail tests a judge can re-check.</p></details>
         <details><summary>Why would anyone pay, and who is it for?</summary><p>The intended first buyer (none yet — $0 revenue) is an owner of a sprawling solo or AI-assisted codebase who needs to know what exists, what is duplicated, and what may be eligible to migrate, license, or sell after provenance, secrets, licence, and rights checks — before a prospective buyer asks. That is the audit pilot, at a proposed founding-pilot price of $495; final pricing is Robert's decision. Agencies and research prospects are secondary intended routes (none yet). No one has paid yet, no market size is invented here, and some prospective code-licensing companies' criteria already rule this estate out; the audit exists because that trust gap is real.</p></details>
         <details><summary>Why not just use a free AI scan, static-analysis tool, or consultant?</summary><p>Those alternatives exist, and for a clean, well-documented repo they may be enough. The Snapshot Audit pilot, at a proposed founding-pilot price of $495, is for sprawling solo or AI-assisted estates where the open question is what exists, what is duplicated, and what may be eligible to migrate, license, or sell after provenance, secrets, licence, and rights checks — a dated census with exclusions, hash and integrity status, and provenance limits printed, delivered by the operator under an agreed scope. No benchmark or head-to-head comparison is claimed, and no customer has paid yet.</p></details>
@@ -1080,7 +1080,7 @@
             <span class="sketch-label">THE FACTS ON THE BOARD</span>
             <dl class="fact-list">
               <div><dt>DEVICE</dt><dd>One phone — <strong>Termux on Android</strong>, solo-directed and AI-assisted</dd></div>
-              <div><dt>FILES</dt><dd><strong>269,235</strong> scanned · 68,655 directories · 1,025 top-level entries</dd></div>
+              <div><dt>FILES</dt><dd><strong>269,235</strong> counted · 68,655 directories · 1,025 top-level entries</dd></div>
               <div><dt>STORAGE</dt><dd><strong>15.03 GB on-phone, self-measured Dec 12, 2026</strong> + 20 GB external drive, owner-reported and inventory pending</dd></div>
               <div><dt>CODE &amp; DATA</dt><dd><strong>30,984 scripts</strong> · <strong>466 databases</strong> · 5.33 GB fractal colony tree</dd></div>
               <div><dt>SERVICES</dt><dd><strong>9 local services</strong> — :8000 and :8011–:8018, all returned 200 in the Dec 12, 2026 health check (not a full functional or security test)</dd></div>
@@ -1107,7 +1107,7 @@
         </div>
       </div>
       <div class="caption">
-        <p style="margin:0"><b>Self-measured counts vs. architecture.</b> Every scanned count above and in the red “as-is” panels below comes from the estate's own December 12, 2026 metadata scan, checkpointed hash scan, and service health checks. The 20 GB external drive is owner-reported, and where a layer is design ahead of deployment, it says so.</p>
+        <p style="margin:0"><b>Self-measured counts vs. architecture.</b> Every census count above and in the red “as-is” panels below comes from the estate's own December 12, 2026 metadata scan, checkpointed hash scan, and service health checks. The 20 GB external drive is owner-reported, and where a layer is design ahead of deployment, it says so.</p>
         <div class="legend"><span class="v">RED PANELS = SELF-MEASURED AS-IS (DEC 12, 2026)</span><span>20 GB EXTERNAL DRIVE = OWNER-REPORTED</span><span>SKETCHES = DIAGRAMS, NOT PHOTOS</span></div>
       </div>
 
@@ -1153,7 +1153,7 @@
           <div class="nodes c3 w3">
             <article class="node"><div class="tri"></div><h3>Bot = Node Estate</h3><div class="role">Execute · Specialize · Collaborate</div>
               <p>In the design, bots are presented as nodes intended to carry skills, tools, local learning, and evidence generation; the roster is catalogued, not each entry tested.</p>
-              <div class="asis"><b>AS-IS</b><strong>30,984 scripts</strong> and <strong>1,025 top-level entries</strong> in the scanned estate, catalogued as <strong>5,000 catalog entries</strong> in the Capability Marketplace (:8011).</div></article>
+              <div class="asis"><b>AS-IS</b><strong>30,984 scripts</strong> and <strong>1,025 top-level entries</strong> in the counted estate, catalogued as <strong>5,000 catalog entries</strong> in the Capability Marketplace (:8011).</div></article>
             <article class="node"><div class="tri"></div><h3>Callable Runtime</h3><div class="role">Allowlist tools · Critic · Validator · Gated execution</div>
               <p>In the design, capability counts only when it can be called through an allowlist with a critic checking — a gate by design, not independently audited.</p>
               <div class="asis"><b>AS-IS</b><strong>9 local services</strong> on ports <strong>8000, 8011–8018</strong>, all returned 200 in the Dec 12, 2026 health check. Local-only, owner-gated by design, not exposed directly to the public internet from this page.</div></article>
@@ -1248,7 +1248,7 @@
           <span class="sketch-label">THE FACTS</span>
           <h3>Estate specs</h3>
           <dl>
-            <div class="row"><dt>Files scanned</dt><dd>269,235</dd></div>
+            <div class="row"><dt>Files counted (metadata)</dt><dd>269,235</dd></div>
             <div class="row"><dt>On-phone estate</dt><dd>15.03 GB<small>self-measured in Termux Dec 12, 2026</small></dd></div>
             <div class="row"><dt>External drive</dt><dd>20 GB<small>owner-reported</small></dd></div>
             <div class="row"><dt>Scripts</dt><dd>30,984</dd></div>
@@ -1261,7 +1261,7 @@
             <div class="row"><dt>External execution</dt><dd>Off<small>financial execution off too</small></dd></div>
             <div class="row"><dt>Revenue</dt><dd>$0</dd></div>
           </dl>
-          <p class="note">567 is the number of agent records, not live processes. The 20 GB external drive is owner-reported with its inventory pending, so it is not included in the scanned file count.</p>
+          <p class="note">567 is the number of agent records, not live processes. The 20 GB external drive is owner-reported with its inventory pending, so it is not included in the census file count.</p>
         </aside>
       </div>
 
@@ -1351,7 +1351,7 @@
           <div class="spec-panel">
             <h4>Estate</h4>
             <dl>
-              <div class="row"><dt>Files scanned</dt><dd>269,235</dd></div>
+              <div class="row"><dt>Files counted (metadata)</dt><dd>269,235</dd></div>
               <div class="row"><dt>On-phone estate, self-measured Dec 12</dt><dd>15.03 GB</dd></div>
               <div class="row"><dt>External hard drive</dt><dd>20 GB reported</dd></div>
               <div class="row"><dt>Combined</dt><dd>~35 GB</dd></div>
@@ -1971,10 +1971,10 @@ var BOTS=[
       'A solo-built, AI-assisted software colony — 269,235 files, 30,984 scripts, 466 databases, 9 services health-checked Dec 12, 2026 — built and operated from one Android phone, now offering the verification layer it built for itself as proposed pilots: codebase audits, cited research, and scoped code licensing.','',
       'CURRENT ACCOMPLISHMENTS (live public site; local estate checked Dec 12, 2026)',
       '- 9/9 local services returned 200 in the Dec 12, 2026 health check: Command Centre, Capability Marketplace, M-COM, OMNI, Commercial Stages 1-5 (:8000, :8011-:8018)',
-      '- 15.03 GB on-phone estate scanned Dec 12, 2026; 68,655 directories; 5.33 GB fractal colony; 5,000 catalog entries; 567 agent records',
+      '- 15.03 GB on-phone estate counted Dec 12, 2026; 68,655 directories; 5.33 GB fractal colony; 5,000 catalog entries; 567 agent records',
       '- SHA-256 integrity scan 242,591 / 269,235 (~90%), checkpointed per file',
       '- On the .tech site: browser Snapshot Audit triage with report export, 23-card bot roster, 21-profile comparison, CGC governance R&D (intended loop, by design)',
-      '- 20 GB external archive is owner-reported and excluded from every scanned count (~35 GB combined)',
+      '- 20 GB external archive is owner-reported and excluded from every census count (~35 GB combined)',
       '- Limits: raw file census before dedupe/provenance exclusion; self-measured, no third-party audit, public repo, or 24/7 availability claimed; 5,000 catalog entries and 567 records, not tested products or live agents','',
       'ELIGIBILITY',
       '- Main public website live on advancedeconomicsystems.tech, HTTPS enforced, registered Dec 12, 2026',
