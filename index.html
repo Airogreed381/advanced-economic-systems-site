@@ -969,7 +969,7 @@
         <div class="sketch-flow">
           <span>CREATOR PROPOSES</span><i>→</i><span>GOVERNOR PERMITS</span><i>→</i><span>CRITIC TESTS</span><i>→</i><span>COORDINATOR ROUTES</span><i>→</i><span class="hot">FEEDBACK TO ESTATE</span>
         </div>
-        <p>The Creator designs a candidate. The Governor applies policy and the owner-approval gate. The Critic checks evidence, tests, and integrity. The Coordinator routes only approved work to the right nodes. Results return to the estate as records and lineage — and the next cycle starts from what was actually proven. External and financial execution stays off until the owner turns it on deliberately.</p>
+        <p>The Creator designs a candidate. The Governor applies policy and the owner-approval gate. The Critic checks evidence, tests, and integrity. The Coordinator routes only approved work to the right nodes. Results return to the estate as records and lineage — and the next cycle starts from what was checked and recorded. External and financial execution stays off until the owner turns it on deliberately.</p>
       </div>
     </div>
   </section>
@@ -1437,7 +1437,7 @@
       <div class="head">
         <span class="coord">CONTROLLED PROMOTION · FOR CUSTOMERS</span>
         <h2>Start with a sample. <em>Then one fixed-scope pilot.</em></h2>
-        <p class="lede">The colony is designed to promote nothing unproven — and neither should you. The $349 / $495 / $750 below are proposed founding-pilot prices; final pricing is Robert's decision before submission — not live, approved, or settled fixed prices. These pilots have not sold yet, so there are no crossed-out “was” prices. Scope, access, confidentiality, turnaround, and payment terms are agreed in writing before work; nothing is charged on this page. One operator, so pilots are taken a few at a time.</p>
+        <p class="lede">The colony is designed to promote only after checks and owner approval — and neither should you. The $349 / $495 / $750 below are proposed founding-pilot prices; final pricing is Robert's decision before submission — not live, approved, or settled fixed prices. These pilots have not sold yet, so there are no crossed-out “was” prices. Scope, access, confidentiality, turnaround, and payment terms are agreed in writing before work; nothing is charged on this page. One operator, so pilots are taken a few at a time.</p>
       </div>
       <div class="grid cols3">
         <article class="card">
@@ -1599,7 +1599,7 @@ var BOTS=[
  {n:"Chord",l:"Memory & promotion",r:"Relationships, recall, lineage, and context.",m:"466 databases · 68,655 directories",s:"Local estate · offline-capable",d:"Records, approvals, and the ledger are held in Stage 1 Core, with databases distributed across the estate."},
  {n:"Fractal Genome",l:"Memory & promotion",r:"Snapshots, recovery, manifests, and reconstruction.",m:"15.03 GB verified live estate",s:"Checkpointed · owner-governed",d:"Colony snapshots, manifests, and checksum work preserve the pattern. The separate 20 GB external archive remains owner-reported and awaits inventory."},
  {n:"Shard",l:"Memory & promotion",r:"Bootstrap, recursion, generations, and continuity.",m:"9 services in the restart path",s:"Local · idempotent restart",d:"A restart script brings the local services back after Android kills Termux."},
- {n:"Controlled Promotion",l:"Memory & promotion",r:"Measure, learn, improve, preserve — then begin the next cycle.",m:"Architecture rule · owner gate",s:"Owner approval required",d:"Proven capability can enter the live colony; unproven capability does not. External and financial execution remains off until deliberately enabled."},
+ {n:"Controlled Promotion",l:"Memory & promotion",r:"Measure, learn, improve, preserve — then begin the next cycle.",m:"Architecture rule · owner gate",s:"Owner approval required",d:"Capability is designed to enter the colony only after checks and owner approval; that gate is not independently audited. External and financial execution remains off until deliberately enabled."},
  {n:"Estate Command Centre",l:"Local services",r:"Telemetry and orchestration across services, intelligence, workstreams, and commercial counts.",m:":8000 · service bot",s:"Local Termux · verified Dec 12, 2026",d:"The owner console for the estate. This website shows a verified snapshot, not a live connection to the phone."},
  {n:"Capability Marketplace",l:"Local services",r:"The estate catalogued as capability, with opportunities, evidence, and services attached.",m:":8011 · 5,000 catalog entries",s:"Local Termux · offline-capable",d:"A local catalog of 5,000 catalog entries; being catalogued does not mean every entry is a separately running process."},
  {n:"M-COM Command Centre",l:"Local services",r:"Prospects, opportunities, evidence, notes, and approvals for the commercial push.",m:":8012 · owner-governed",s:"Local Termux · external execution off",d:"Pipeline management stays under owner control, with revenue honestly at $0 until a real payment lands."},
@@ -1880,7 +1880,7 @@ var BOTS=[
     var score=Math.round(integrity+resilience+governance+headroom);
     document.getElementById('auditScore').textContent=files?score:'—';
     var verdict=!files?'Enter a file census and the audit will triage integrity, resilience, governance, and storage headroom.':
-      score>=85?name+' is in strong shape on this triage: verified, redundant, and governed. The paid audit would now inspect duplicates, secrets, and provenance.':
+      score>=85?name+' scores strongly on the numbers entered here — that is triage from self-reported inputs, not independent verification. The paid audit would now inspect duplicates, secrets, and provenance.':
       score>=70?name+' has a sound base with specific gaps below. Close them before a sale, license, migration, or fundraise depends on the numbers.':
       score>=50?name+' is a real, governed build carrying concentration risk. The findings below are the difference between impressive and dependable.':
       name+' needs verification and resilience work before anyone should rely on it. Start with the ranked actions, in order.';
