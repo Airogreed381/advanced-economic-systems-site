@@ -565,7 +565,7 @@
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <span class="pill"><span class="dot"></span> PUBLIC PRODUCT DEMO LIVE · FUND APPLICATION MATERIALS BEING FINALIZED · DEC 14, 2026</span>
+          <span class="pill"><span class="dot"></span> PUBLIC PRODUCT DEMO LIVE · APPLICATION MATERIALS READY FOR FINAL REVIEW · SUBMISSION NOT CONFIRMED · DEC 14, 2026</span>
           <h1>Built from scratch in 3 months. One phone. One owner. <em>A fractal colony of software.</em></h1>
           <p class="lede"><strong style="color:#fff">What I built:</strong> Advanced Economic Systems (AES) — AIROGREEDS and MythOS — an owner-gated software estate (gates by design, not independently audited) of <strong style="color:#fff">10 local health endpoints (nine AES application services plus FAIOE), 269,235 files, 30,984 scripts, and 466 databases</strong>, designed solo by Robert Bevell and owner-operated when Termux is awake, AI-assisted, in Termux on one Android phone. <strong style="color:#fff">Why it matters:</strong> the proposed first pilot is one narrow wedge — an operator-delivered codebase snapshot audit for a prospective customer's estate (not sold as of Dec 13, 2026) — built by measuring this estate first (AES's own counts are self-measured, not independently audited). Cited research and scoped licensing are secondary routes, not three simultaneous startups.</p>
           <div class="ctas">
@@ -612,7 +612,7 @@
           <div class="big">10 / 10 <small>local health endpoints</small></div>
           <h3>Nine AES application services, plus FAIOE — 10 endpoints total</h3>
           <p>Nine AES application services: Command Centre (:8000), Capability Marketplace (:8011), M-COM (:8012), OMNI (:8013), and <strong>five commercial stages</strong> (:8014–:8018). FAIOE (:8765) is the tenth local health endpoint. All 10 endpoints returned HTTP 200 in the Dec 13, 2026 check. All are local-only and owner-gated; a health response is not a full functional or security test.</p>
-          <div class="go"><a href="#build">SEE THE NINE →</a></div>
+          <div class="go"><a href="#build">SEE ALL 10 ENDPOINTS →</a></div>
         </article>
 
         <article class="win">
@@ -691,7 +691,7 @@
       </div>
       <div class="ladder" aria-label="Thirty second demo">
         <div class="rung"><b>0–10 SEC · RUN IT</b><h3>Triage an estate</h3><p>The public AES Snapshot Audit triage is preloaded with the self-measured Dec 12 counts. Change any number — findings, risks, and the downloadable report update instantly.</p><div class="ctas"><a class="btn" href="#demo">1 · Working demo</a></div></div>
-        <div class="rung"><b>10–20 SEC · EVIDENCE</b><h3>See the Dec 12 service check</h3><p>Switch Overview → 9 AES Services + FAIOE → Commercial. Dated Dec 12, 2026 counts, ports and health check, evidence method, and the honest $0.</p><div class="ctas"><a class="btn" href="#build">2 · Evidence</a></div></div>
+        <div class="rung"><b>10–20 SEC · EVIDENCE</b><h3>See the Dec 12 service check</h3><p>Switch Overview → 10 Endpoints (9 AES + FAIOE) → Commercial. Dated Dec 12, 2026 counts, ports and health check, evidence method, and the honest $0.</p><div class="ctas"><a class="btn" href="#build">2 · Evidence</a></div></div>
         <div class="rung"><b>20–30 SEC · GOVERNANCE</b><h3>See the CGC gate</h3><p>The intended CGC loop: Creator proposes, Governor permits, Critic tests, Coordinator routes — then compare any two of 21 role profiles below.</p><div class="ctas"><a class="btn" href="#cgc">3 · CGC R&amp;D</a></div></div>
       </div>
       <div class="ctas">
@@ -815,7 +815,7 @@
         </div>
         <div class="tabs" role="tablist" aria-label="Dashboard views">
           <button class="tab" role="tab" aria-selected="true" data-panel="p-overview">Overview</button>
-          <button class="tab" role="tab" aria-selected="false" data-panel="p-services">9 AES Services + FAIOE</button>
+          <button class="tab" role="tab" aria-selected="false" data-panel="p-services">10 Endpoints (9 AES + FAIOE)</button>
           <button class="tab" role="tab" aria-selected="false" data-panel="p-commercial">Commercial</button>
         </div>
         <div class="dash-body">
@@ -840,7 +840,7 @@
             <div class="kpis">
               <div class="kpi"><b>5</b><span>Commercial stages</span><span class="delta">:8014–:8018 · records → launch planning</span></div>
               <div class="kpi"><b>1,003</b><span>Market targets mapped</span><span class="delta">multiple regions &amp; lanes</span></div>
-              <div class="kpi"><b>3</b><span>Pilot offers ready</span><span class="delta">approved Dec 13, 2026</span></div>
+              <div class="kpi"><b>3</b><span>Pilot offers ready</span><span class="delta">approved Dec 13, 2026 · Market Map is separate, proposed, not listed</span></div>
               <div class="kpi"><b>$0</b><span>Revenue at Dec 13, 2026</span><span class="delta">pre-revenue, on the record</span></div>
             </div>
             <div style="margin-top:16px">
@@ -1416,7 +1416,7 @@
               <div class="row"><dt>Metadata census</dt><dd>Complete · Dec 12, 2026</dd></div>
               <div class="row"><dt>SHA-256 hashing (fingerprints recorded; duplicate/integrity comparison not completed as of Dec 13, 2026)</dt><dd>269,229 / 269,235 · 99.9978%</dd></div>
               <div class="row"><dt>Local health endpoints</dt><dd>10 / 10 returned HTTP 200 (9 AES services + FAIOE)</dd></div>
-              <div class="row"><dt>Health check date</dt><dd>Dec 12, 2026</dd></div>
+              <div class="row"><dt>Health check date</dt><dd>Dec 13, 2026</dd></div>
               <div class="row"><dt>Audit</dt><dd>Stage 4 :8017 · read-only, checked Dec 12, 2026</dd></div>
               <div class="row"><dt>Monitoring</dt><dd>OMNI :8013 · local probes, checked Dec 12, 2026</dd></div>
               <div class="row"><dt>External drive inventory</dt><dd>Pending</dd></div>
@@ -1573,7 +1573,7 @@ var SERVICES=[
 var rows=document.getElementById('svcRows'), grid=document.getElementById('svcGrid');
 SERVICES.forEach(function(svc){
   var row=document.createElement('div'); row.className='svc-row';
-  row.innerHTML='<span class="dot"></span><span class="port"></span><div><div class="name"></div><div class="desc"></div></div><span class="status">200 · DEC 12</span>';
+  row.innerHTML='<span class="dot"></span><span class="port"></span><div><div class="name"></div><div class="desc"></div></div><span class="status">200 · DEC 13</span>';
   row.querySelector('.port').textContent=':'+svc.p;
   row.querySelector('.name').textContent=svc.n;
   row.querySelector('.desc').textContent=svc.s;
