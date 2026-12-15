@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>AES Evidence Index — Methods, Dates & Exclusions</title>
+<style>
+:root{color-scheme:dark;--bg:#080506;--panel:#15090b;--line:#512027;--ink:#f7eded;--muted:#cdb8ba;--red:#ff6258}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:32px 20px 72px}a{color:var(--red)}h1,h2{line-height:1.15}h1{font-size:clamp(2rem,5vw,3.2rem);margin:.4rem 0}h2{margin-top:2.4rem;font-size:1.4rem}
+.kicker{color:var(--red);font:600 .78rem ui-monospace,monospace;letter-spacing:.12em}
+.lede,.note{color:var(--muted)}.panel{border:1px solid var(--line);background:var(--panel);padding:18px;margin:20px 0}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.92rem}
+th,td{padding:12px;border:1px solid var(--line);text-align:left;vertical-align:top}th{background:#260d11;color:#fff}
+code{overflow-wrap:anywhere;color:#ffd1ce}.status{font-weight:700;color:var(--red)}
+@media(max-width:760px){table,tbody,tr,td{display:block}thead{display:none}tr{border:1px solid var(--line);margin:14px 0}td{border:0;border-bottom:1px solid var(--line)}td:last-child{border:0}td:before{content:attr(data-label);display:block;color:var(--red);font:600 .72rem ui-monospace,monospace;letter-spacing:.08em;margin-bottom:4px}}
+</style>
+</head>
+<body><main>
+<p class="kicker">ADVANCED ECONOMIC SYSTEMS · PUBLIC EVIDENCE REGISTER</p>
+<h1>Evidence index</h1>
+<p class="lede">Methods, measurement dates, and exclusions for quantitative headline claims. This register distinguishes measured owner-side counts, owner-reported information, and public-source observations. It is not a third-party audit, security certification, provenance clearance, or proof that every item is unique, original, deployable, or commercially licensable.</p>
+<div class="panel"><strong>Register version:</strong> 2026-12-15<br><strong>Evidence posture:</strong> Owner-reported / self-measured unless a row explicitly says otherwise. Historical measurements retain their original dates; this page does not silently refresh them.<br><strong>Source scope:</strong> AES public site and owner-reported estate audit notes. Private manifests, file paths, secrets, and raw inventory are intentionally not published.</div>
+<h2>Estate inventory and storage</h2>
+<table><thead><tr><th>Headline</th><th>Method</th><th>Measurement date</th><th>Exclusions / limits</th></tr></thead><tbody>
+<tr><td data-label="Headline"><strong>269,235 files</strong></td><td data-label="Method">Metadata census of the raw Termux tree; count filesystem entries without claiming code originality.</td><td data-label="Date">2026-12-12</td><td data-label="Exclusions">Raw count includes duplicates, snapshots, caches, tooling, and dependencies. Not a count of unique or original source files. Self-measured; no third-party audit.</td></tr>
+<tr><td data-label="Headline"><strong>15.03 GB on-phone estate</strong></td><td data-label="Method">Owner-side metadata/storage census of the Termux estate.</td><td data-label="Date">2026-12-12</td><td data-label="Exclusions">Does not represent free device capacity. Not deduplicated. Do not add the external-drive figure to produce a combined total.</td></tr>
+<tr><td data-label="Headline"><strong>68,655 directories; 1,025 top-level entries</strong></td><td data-label="Method">Directory and top-level entry counts from the same raw metadata census.</td><td data-label="Date">2026-12-12</td><td data-label="Exclusions">Includes the raw tree's snapshots, caches, dependencies, and tooling; not a measure of unique projects.</td></tr>
+<tr><td data-label="Headline"><strong>30,984 scripts; 466 databases</strong></td><td data-label="Method">File-type / extension and database-file inventory within the raw Termux census.</td><td data-label="Date">2026-12-12</td><td data-label="Exclusions">Counts are not a code-quality review, database integrity check, functional test, ownership determination, or licence/provenance finding.</td></tr>
+<tr><td data-label="Headline"><strong>5.33 GB fractal-colony tree</strong></td><td data-label="Method">Directory-tree size reported by the owner-side estate census.</td><td data-label="Date">2026-12-12</td><td data-label="Exclusions">Includes retained generations/snapshots as present in that tree; not a deduplicated logical-data size or independent backup verification.</td></tr>
+<tr><td data-label="Headline"><strong>20 GB external archive</strong></td><td data-label="Method">Owner-reported external-drive capacity; vault access and a write test were owner-confirmed.</td><td data-label="Date">2026-12-14 confirmation</td><td data-label="Exclusions">Archive contents and overlap with the phone estate have not been reconciled. Excluded from all file and size census totals; no combined total claimed.</td></tr>
+</tbody></table>
+<h2>Hashing and integrity</h2>
+<table><thead><tr><th>Headline</th><th>Method</th><th>Measurement date</th><th>Exclusions / limits</th></tr></thead><tbody>
+<tr><td data-label="Headline"><strong>269,229 / 269,235 SHA-256 fingerprints (99.9978%)</strong></td><td data-label="Method">Checkpointed per-file SHA-256 fingerprinting; progress is counted against the raw file census. Existing checkpoint/manifest is retained as the run record.</td><td data-label="Date">2026-12-13 checkpoint</td><td data-label="Exclusions">Six exceptions remain at this checkpoint. Hash coverage is not proof of file correctness, authenticity, ownership, uniqueness, or provenance. Duplicate/integrity comparison was not complete at the checkpoint. No 100% claim is made.</td></tr>
+</tbody></table>
+<p class="note">The six outstanding hash exceptions must be resolved or recorded individually against the preserved manifest. A missing/unreadable/changed file must not be silently counted as successfully hashed. A completed hash pass must retain the original manifest and checkpoint history.</p>
+<h2>Services and registry</h2>
+<table><thead><tr><th>Headline</th><th>Method</th><th>Measurement date</th><th>Exclusions / limits</th></tr></thead><tbody>
+<tr><td data-label="Headline"><strong>10 / 10 local health endpoints returned HTTP 200</strong></td><td data-label="Method">HTTP health-endpoint checks against nine AES application services and FAIOE; ports 8000, 8011–8018, and 8765.</td><td data-label="Date">2026-12-13</td><td data-label="Exclusions">Point-in-time local response only. Not a full functional, security, load, resilience, or uptime test. Android may stop Termux; no 24/7 availability claim.</td></tr>
+<tr><td data-label="Headline"><strong>626 registry records (567 existing + 59 staged)</strong></td><td data-label="Method">Owner-side One Drop registry count, with 8 workstreams and 59 assignments reported.</td><td data-label="Date">2026-12-13 snapshot</td><td data-label="Exclusions">Records are not live processes, simultaneous agents, independently tested agents, or proof of external execution. Staged records are not represented as deployed.</td></tr>
+<tr><td data-label="Headline"><strong>5,000 Capability Marketplace entries</strong></td><td data-label="Method">Marketplace catalogue entry count.</td><td data-label="Date">2026-12-12</td><td data-label="Exclusions">Not 5,000 independently tested, unique, production-ready, owned, or sellable products.</td></tr>
+</tbody></table>
+<h2>Commercial and public-interest figures</h2>
+<table><thead><tr><th>Headline</th><th>Method</th><th>Measurement date</th><th>Exclusions / limits</th></tr></thead><tbody>
+<tr><td data-label="Headline"><strong>1,003 researched targets</strong></td><td data-label="Method">Owner-maintained market research and target-tracking map.</td><td data-label="Date">2026-12-13 public snapshot</td><td data-label="Exclusions">Targets are not customers, qualified buyers, consented leads, active partners, or sales. Replies and meeting interest are not revenue.</td></tr>
+<tr><td data-label="Headline"><strong>$0 revenue</strong></td><td data-label="Method">Owner-reported commercial ledger / revenue status.</td><td data-label="Date">2026-12-13</td><td data-label="Exclusions">Pre-revenue at the stated date. No customers, subscribers, or paid pilots are claimed by this figure.</td></tr>
+</tbody></table>
+<h2>Security, provenance, and licensing gate</h2>
+<div class="panel">
+<p class="status">NOT CLEARED FOR LICENSING OR SUBSET SHARING</p>
+<p>Hash fingerprints alone do not establish rights or provenance. Before any subset is licensed, transferred, published, or shared, the exact proposed subset must pass a secrets scan, source/provenance and dependency review, licence and attribution review, ownership/third-party-material review, and a human approval checkpoint. Record the tool/version, scan date, scope, exclusions, findings, remediation, and reviewer for each run.</p>
+<p>No secrets/provenance clearance is asserted by this index. Private file manifests and raw scan outputs are not published here.</p>
+</div>
+<h2>Storage and continuity gate</h2>
+<p>Current free space on the phone is not asserted here. Prior owner reports described the phone as critically full; the external vault was separately reported with available capacity and a successful write test. Before another full scan or snapshot, measure free space on the active source and destination, verify destination write/read and capacity, and preserve a rollback point. Do not delete duplicates or old snapshots solely to create headroom without owner review.</p>
+<h2>Change control</h2>
+<p>This index is versioned with the website source. Update a row only when a dated source record exists. Preserve prior values and their dates; do not overwrite historical measurements with newer values. Where a check has not run, label it pending or unknown rather than inferred.</p>
+<p><a href="/">Return to Advanced Economic Systems</a></p>
+</main></body></html>
