@@ -691,7 +691,7 @@
       </div>
       <div class="ladder" aria-label="Thirty second demo">
         <div class="rung"><b>0–10 SEC · RUN IT</b><h3>Triage an estate</h3><p>The public AES Snapshot Audit triage is preloaded with the self-measured Dec 12 counts. Change any number — findings, risks, and the downloadable report update instantly.</p><div class="ctas"><a class="btn" href="#demo">1 · Working demo</a></div></div>
-        <div class="rung"><b>10–20 SEC · EVIDENCE</b><h3>See the Dec 12 service check</h3><p>Switch Overview → 10 Endpoints (9 AES + FAIOE) → Commercial. Dated Dec 12, 2026 counts, ports and health check, evidence method, and the honest $0.</p><div class="ctas"><a class="btn" href="#build">2 · Evidence</a></div></div>
+        <div class="rung"><b>10–20 SEC · EVIDENCE</b><h3>See the Dec 13 service check</h3><p>Switch Overview → 10 Endpoints (9 AES + FAIOE) → Commercial. Dec 12 estate census, Dec 13 health check, ports, evidence method, and the honest $0.</p><div class="ctas"><a class="btn" href="#build">2 · Evidence</a></div></div>
         <div class="rung"><b>20–30 SEC · GOVERNANCE</b><h3>See the CGC gate</h3><p>The intended CGC loop: Creator proposes, Governor permits, Critic tests, Coordinator routes — then compare any two of 21 role profiles below.</p><div class="ctas"><a class="btn" href="#cgc">3 · CGC R&amp;D</a></div></div>
       </div>
       <div class="ctas">
@@ -805,13 +805,13 @@
       <div class="head">
         <span class="coord">EVIDENCE · DATED SELF-MEASURED SNAPSHOT</span>
         <h2>What was found inside <em>269,235 files?</em></h2>
-        <p class="lede">The estate is local under owner control when Termux is awake — not exposed directly to the public internet from this page. Below is a <strong style="color:#fff">recreated summary — not a screenshot and not live telemetry</strong> — from counts and health checks on December 12, 2026, when all nine AES application services plus FAIOE (10 local health endpoints total) returned HTTP 200 on Dec 13, 2026. Between checks, Android may kill Termux; availability is not claimed 24/7. The 20 GB external drive sits outside it until its inventory is done.</p>
+        <p class="lede">The estate is local under owner control when Termux is awake — not exposed directly to the public internet from this page. Below is a <strong style="color:#fff">recreated summary — not a screenshot and not live telemetry</strong> — from the December 12, 2026 estate census and the separate December 13, 2026 health check, when all nine AES application services plus FAIOE (10 local health endpoints total) returned HTTP 200. Between checks, Android may kill Termux; availability is not claimed 24/7. The 20 GB external drive sits outside it until its inventory is done.</p>
       </div>
       <div class="dash" aria-label="Estate dashboard snapshot">
         <div class="dash-bar">
           <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
           <span class="mono">AES Command Centre — owner console · 127.0.0.1</span>
-          <span class="snapshot">CHECKED · DEC 12, 2026</span>
+          <span class="snapshot">CENSUS DEC 12 · HEALTH CHECK DEC 13, 2026</span>
         </div>
         <div class="tabs" role="tablist" aria-label="Dashboard views">
           <button class="tab" role="tab" aria-selected="true" data-panel="p-overview">Overview</button>
@@ -1931,7 +1931,7 @@ var BOTS=[
     });
     var findings=[], actions=[];
     if(!files){findings.push('No census entered yet — file, script, and database counts are the minimum evidence base.'); actions.push('Run a metadata census before making any claim about the estate.')}
-    if(files&&coverage<1){findings.push(fmt(files-hashed)+' of '+fmt(files)+' files have no hash yet ('+(coverage*100).toFixed(1)+'% coverage).'); actions.push('Finish the checkpointed SHA-256 hashing to 100% and keep the manifest.')}
+    if(files&&coverage<1){findings.push(fmt(files-hashed)+' of '+fmt(files)+' files have no hash yet ('+(coverage*100).toFixed(4)+'% coverage).'); actions.push('Finish the checkpointed SHA-256 hashing to 100% and keep the manifest.')}
     if(files&&coverage>=1) findings.push('Hash coverage is complete on the entered census.');
     if(files&&rawHashed>files){findings.push('Entered hashed count ('+fmt(rawHashed)+') exceeds entered file count ('+fmt(files)+') — capped at 100% here; the census inputs disagree.'); actions.push('Correct the census inputs so hashed files cannot exceed total files, then re-run the triage.')}
     if(files&&scripts>files){findings.push('Entered script count ('+fmt(scripts)+') exceeds entered file count ('+fmt(files)+') — scripts are a subset of files, so the census inputs disagree.'); actions.push('Correct the census inputs so scripts cannot exceed total files, then re-run the triage.')}
@@ -1959,7 +1959,7 @@ var BOTS=[
       'READINESS TRIAGE: '+(files?score+' / 100':'not scored — no census'),
       verdict,'',
       'CENSUS ENTERED',
-      'Files: '+fmt(files)+' · Hashed: '+fmt(hashed)+' ('+(coverage*100).toFixed(1)+'%)',
+      'Files: '+fmt(files)+' · Hashed: '+fmt(hashed)+' ('+(coverage*100).toFixed(4)+'%)',
       'Scripts: '+fmt(scripts)+' · Databases: '+fmt(dbs)+' · Size: '+size.toFixed(2)+' GB',
       'Services entered: '+fmt(services)+' · Hosts: '+fmt(hosts)+' · Peak storage: '+storage+'%',
       'Backup: '+backup+' · Approval gates: '+(gates?'owner-gated':'none')+' · External execution: '+(externalOff?'off / gated':'on'),'',
