@@ -102,6 +102,21 @@
   .btn.ghost:hover{border-color:var(--red);color:var(--red2)}
   .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
   .fineprint{font-size:.86rem;color:var(--faint);margin-top:16px;max-width:52rem}
+  .scanner{margin-top:22px;padding:18px;border:1px solid var(--line2);background:var(--bg2)}
+  .scanner-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+  .scanner-head h3{font-size:1.15rem;margin-top:6px}
+  .scanner-grid{display:grid;gap:16px;margin-top:18px}
+  @media(min-width:700px){.scanner-grid{grid-template-columns:1fr 1fr}}
+  .scanner small{display:block;color:var(--faint);margin-top:6px;font-size:.78rem}
+  .scanner input[type=file]{width:100%;color:var(--muted);font-size:.82rem}
+  .scanner input[type=text]{width:100%;margin-bottom:8px}
+  .scanner-limits{font-size:.8rem;color:var(--faint);border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
+  .scanner-status{margin-top:14px;color:var(--red2);font:.82rem "IBM Plex Mono",monospace;overflow-wrap:anywhere}
+  .scanner progress{width:100%;height:10px;margin-top:10px;accent-color:var(--red)}
+  .scanner-results{margin-top:14px;padding:12px;background:var(--panel);border:1px solid var(--line);font-size:.84rem;overflow-wrap:anywhere}
+  .scanner-results ul{padding-left:20px;max-height:220px;overflow:auto}
+  .scanner .ctas button:disabled{opacity:.45;cursor:not-allowed}
+
 
   header{position:sticky;top:0;z-index:30;background:rgba(6,3,4,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;gap:14px;min-height:66px}
@@ -626,7 +641,7 @@
         <p class="lede"><strong>Dec 13, 2026 update:</strong> 10/10 local health endpoints returned HTTP 200 (8000, 8011–8018, plus FAIOE on 8765); One Drop registry verified at 626 agent records (567 + 59 owner-authorized staged) across 8 workstreams with 59 assignments; SHA-256 hashing: 269,229 of 269,235 files; six exceptions remain, an internal exact-content scan reported 124,884 unique contents, 46,604 exact-duplicate groups, and 3.963 GB potentially reclaimable for owner review only (nothing deleted); this scan does not complete the broader duplicate, integrity, or provenance comparison; founding-pilot prices approved for outreach, none sold, revenue $0. Earlier Dec 12 figures below are dated snapshots.</p>
 
         <h2>Built so far — <em>with limits printed.</em></h2>
-        <p class="lede">What one owner built from scratch in 3 months, before any funding — pushed to the front, with the status of each item printed on it. <strong style="color:#fff">Live</strong> means public on this domain. <strong style="color:#fff">Checked</strong> means measured on the phone on December 12, 2026, not 24/7 telemetry. Catalogued is never dressed up as tested, and revenue was $0 as of Dec 13, 2026.</p>
+        <p class="lede">What one owner reports building in roughly three months, before any funding — with each item's status printed. <strong style="color:#fff">Live</strong> means public on this domain. <strong style="color:#fff">Checked</strong> means measured on the phone on December 12–13, 2026, not 24/7 telemetry. Catalogued is never dressed up as tested, and revenue was $0 as of Dec 13, 2026.</p>
       </div>
 
       <div class="wins" aria-label="Current accomplishments">
@@ -666,7 +681,7 @@
           <span class="saas-state">LIVE · PUBLIC ON THIS DOMAIN · BROWSER</span>
           <div class="big">1 <small>browser triage tool</small></div>
           <h3>Browser triage judges can run on this page</h3>
-          <p>The <strong>AES Snapshot Audit triage</strong> on this page turns entered estate-census numbers into findings, ranked actions, and a downloadable report — method and limits printed beside it, nothing typed sent or stored. Beside it: a searchable 23-card bot roster and a 21-profile role comparison.</p>
+          <p>The <strong>AES Snapshot Audit</strong> includes a browser-native SHA-256 folder scanner and public GitHub repository scanner, plus an entered-count triage report. File contents are processed in the visitor's browser and are not uploaded. The tool is bounded by browser memory, file-size and GitHub public API limits; skipped files and limits are disclosed in its report. Beside it: a searchable 23-card bot roster and a 21-profile role comparison.</p>
           <div class="go"><a href="#demo">RUN IT NOW →</a></div>
         </article>
 
@@ -765,7 +780,7 @@
         <div><span class="no">04</span><span><b>A 90-day operating plan.</b> Dated outputs, measurable checks, and a risk register — not “build the MVP” after the check.</span></div>
         <div><span class="no">05</span><span><b>Governance research.</b> Creator, Governor, Critic, Coordinator — with measured evaluations planned if a grant is awarded to replace role profiles.</span></div>
         <div><span class="no">06</span><span><b>First-revenue routes mapped — none sold as of Dec 13, 2026.</b> 1,003 international targets, pilots at founding-pilot prices approved for outreach Dec 13, 2026, a packaged Market Map, and scoped code licensing.</span></div>
-        <div><span class="no">07</span><span><b>Honest zeros.</b> $0 revenue as of Dec 13, 2026, 567 records rather than 567 live processes, illustrative renders labelled as imagery.</span></div>
+        <div><span class="no">07</span><span><b>Honest zeros.</b> $0 revenue as of Dec 13, 2026; 626 registry records (567 existing + 59 staged), not 626 live processes; illustrative renders labelled as imagery.</span></div>
         <div><span class="no">08</span><span><b>Checkpointed recovery.</b> Checkpointed hashing and idempotent restarts used after Android kills and storage that hit 98% full.</span></div>
       </div>
     </div>
@@ -777,12 +792,12 @@
       <div class="head">
         <span class="coord">WORKING DEMO · BROWSER SNAPSHOT TRIAGE</span>
         <h2>Don't take the pitch. <em>Run the public triage.</em></h2>
-        <p class="lede">Preloaded with AES's self-measured December 12, 2026 counts — including the weaknesses funding is meant to fix. Replace them with any codebase's census and the triage, findings, ranked actions, and report rebuild instantly. It does not read your files, connect to the phone, or certify anything — the limits are printed with the method.</p>
+        <p class="lede">Run a real, local SHA-256 scan of a folder you select, or inspect a public GitHub repository. Files are read and fingerprinted in this browser; nothing is uploaded. The AES sample remains available as a one-click baseline. Scanner limits, skipped files, and evidence scope are reported explicitly.</p>
       </div>
       <div class="instrument">
         <div class="instrument-bar">
           <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="mono">AES Snapshot Audit triage demo · runs entirely in your browser · nothing you type is sent or stored</span>
+          <span class="mono">AES Snapshot Audit · browser-native SHA-256 · local processing only</span>
           <span class="snapshot">LIVE TOOL</span>
         </div>
         <div class="instrument-grid">
@@ -805,7 +820,18 @@
               <div class="field"><label for="aGates">Approval gates</label><select id="aGates"><option value="yes" selected>Owner-gated</option><option value="no">None</option></select></div>
               <div class="field"><label for="aExternal">External execution</label><select id="aExternal"><option value="off" selected>Off / gated</option><option value="on">On</option></select></div>
             </div>
-            <p class="method">AES preset, exactly: 15.03 GB on-phone in Termux, self-measured Dec 12, 2026; the separate 20 GB owner-reported external archive is excluded. Peak storage hit 98% full. One phone is the point — and the risk.</p>
+            <p class="method">AES baseline: 269,235 files in the Dec 12, 2026 metadata census; 269,229 SHA-256 fingerprints recorded; six exceptions remain. The separate 20 GB external archive is owner-reported and excluded. Hash coverage is not a full integrity, provenance, or restore verification.</p>
+            <section class="scanner" aria-labelledby="scannerTitle">
+              <div class="scanner-head"><div><span class="num">REAL SHA-256 SCANNER</span><h3 id="scannerTitle">Fingerprint a folder or public repository</h3></div><span class="badge">BROWSER ONLY</span></div>
+              <div class="scanner-grid">
+                <div class="field"><label for="folderFiles">Choose a local folder</label><input id="folderFiles" type="file" webkitdirectory directory multiple><small>Folder selection works in supported Chromium browsers. Your files stay on this device.</small></div>
+                <div class="field"><label for="githubRepo">Public GitHub repository</label><input id="githubRepo" type="text" placeholder="owner/repository" autocomplete="off" spellcheck="false"><button class="filter" id="scanGithub" type="button">Scan public repository</button><small>Public source files only; no sign-in or private repository access.</small></div>
+              </div>
+              <div class="scanner-limits">Limits: up to 1,000 local files or 200 GitHub files; files over 64 MiB are skipped; GitHub scan capped at 100 MiB total. Web Crypto SHA-256 must be available in this secure context. No files are uploaded or retained by this page.</div>
+              <div class="scanner-status" id="scannerStatus" role="status" aria-live="polite">Choose a folder or enter a public repository to start a real fingerprint scan.</div>
+              <progress id="scannerProgress" max="1" value="0" aria-label="Scan progress" hidden></progress><div class="scanner-results" id="scannerResults" hidden></div>
+              <div class="ctas"><button class="btn" id="downloadScanJson" type="button" disabled>Download scan JSON</button><button class="btn ghost" id="downloadScanMd" type="button" disabled>Download scan report</button></div>
+            </section>
           </form>
           <div class="audit-out" aria-live="polite">
             <div class="score-line">
@@ -1034,7 +1060,7 @@
       <div class="head">
         <span class="coord">USE OF FUNDS</span>
         <h2>What funding <em>would buy.</em></h2>
-        <p class="lede">Advanced Economic Systems is preparing its application to the .tech No Excuses Fund (not submitted as of Dec 13, 2026 as of Dec 13, 2026; submission by the Dec 15, 2026 deadline) — up to $100,000, equity-free, for builders who ship anyway. The colony already exists; funding would address the ceiling a single phone puts on it.</p>
+        <p class="lede">Advanced Economic Systems is preparing its application to the .tech No Excuses Fund (not submitted as of Dec 15, 2026; submission by the Dec 15, 2026 deadline) — up to $100,000, equity-free, for builders who ship anyway. The colony already exists; funding would address the ceiling a single phone puts on it.</p>
       </div>
       <div class="deadline"><b>DEADLINE · DEC 15, 2026</b><span>The .tech No Excuses Fund closes December 15, 2026 — up to $100,000, equity-free. <a href="https://advancedeconomicsystems.tech">advancedeconomicsystems.tech</a> was registered through the fund flow (Dec 12, 2026; expires Dec 12, 2027), serving this site with HTTPS enforced and www redirecting to the main address. This page is the estate's public home for that application and, by intent, for prospective-buyer conversations after it.</span></div>
 
@@ -2058,6 +2084,44 @@ var BOTS=[
     ].join('\n'));
   });
   render();
+})();
+
+/* Real browser-side SHA-256 scanner: local folder or public GitHub repository. */
+(function(){
+ var folder=document.getElementById('folderFiles'),repoInput=document.getElementById('githubRepo'),status=document.getElementById('scannerStatus'),progress=document.getElementById('scannerProgress'),results=document.getElementById('scannerResults'),jsonBtn=document.getElementById('downloadScanJson'),mdBtn=document.getElementById('downloadScanMd');
+ if(!folder||!status)return;
+ var MAX_FILES=1000,MAX_FILE=64*1024*1024,MAX_TOTAL=100*1024*1024,scan=null,busy=false;
+ function say(t){status.textContent=t}
+ function hex(buf){return Array.prototype.map.call(new Uint8Array(buf),function(b){return b.toString(16).padStart(2,'0')}).join('')}
+ function download(name,body,type){var u=URL.createObjectURL(new Blob([body],{type:type})),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},1500)}
+ function render(data){
+  scan=data;jsonBtn.disabled=false;mdBtn.disabled=false;results.hidden=false;results.innerHTML='';
+  var p=document.createElement('p');p.textContent=data.source+': '+data.scanned+' files fingerprinted, '+data.skipped.length+' skipped, '+data.bytesHashed+' bytes hashed; SHA-256 computed in this browser.';results.appendChild(p);
+  var ul=document.createElement('ul');data.files.slice(0,12).forEach(function(f){var li=document.createElement('li');li.textContent=f.path+' — '+f.sha256;ul.appendChild(li)});if(data.files.length>12){var li=document.createElement('li');li.textContent='… '+(data.files.length-12)+' more fingerprints in the downloadable report.';ul.appendChild(li)}results.appendChild(ul);
+  if(data.skipped.length){var q=document.createElement('p');q.textContent='Skipped: '+data.skipped.slice(0,8).map(function(x){return x.path+' ('+x.reason+')'}).join('; ')+(data.skipped.length>8?' …':'');results.appendChild(q)}
+ }
+ async function hashFile(file,path){if(!window.crypto||!crypto.subtle)throw Error('Web Crypto SHA-256 is unavailable. Open this page over HTTPS in a supported browser.');if(file.size>MAX_FILE)return {skip:{path:path,reason:'over 64 MiB per-file limit'}};var buf=await file.arrayBuffer();return {item:{path:path,size:file.size,sha256:hex(await crypto.subtle.digest('SHA-256',buf)),algorithm:'SHA-256'}}}
+ async function runFiles(items,source){
+  if(busy)return;busy=true;scan=null;jsonBtn.disabled=true;mdBtn.disabled=true;results.hidden=true;progress.hidden=false;progress.value=0;var files=[],skipped=[],total=0;
+  try{var selected=items.slice(0,MAX_FILES);if(items.length>MAX_FILES)skipped.push({path:'[selection]',reason:'file count capped at '+MAX_FILES});
+   for(var i=0;i<selected.length;i++){var entry=selected[i],file=entry.file,path=entry.path||file.webkitRelativePath||file.name;if(total+file.size>MAX_TOTAL){skipped.push({path:path,reason:'100 MiB cumulative scan limit reached'});continue}var out=await hashFile(file,path);if(out.skip){skipped.push(out.skip);continue}files.push(out.item);total+=file.size;progress.value=(i+1)/selected.length;say('Hashing '+(i+1)+' / '+selected.length+' · '+path)}
+   render({schema:'AES-BROWSER-SHA256-SCAN-1',generatedAt:new Date().toISOString(),source:source,method:'Web Crypto API crypto.subtle.digest SHA-256 in visitor browser',uploaded:false,scanned:files.length,bytesHashed:total,files:files,skipped:skipped,limits:{maxFiles:MAX_FILES,maxFileBytes:MAX_FILE,maxTotalBytes:MAX_TOTAL}});say('Scan complete: '+files.length+' fingerprints, '+skipped.length+' skipped. Files were not uploaded.');
+  }catch(e){say('Scan stopped: '+(e&&e.message?e.message:String(e)))}finally{busy=false;progress.hidden=true}
+ }
+ folder.addEventListener('change',function(){var selected=Array.prototype.slice.call(folder.files||[]);if(selected.length)runFiles(selected.map(function(f){return {file:f,path:f.webkitRelativePath||f.name}}),'Local folder')});
+ var gh=document.getElementById('scanGithub');if(gh)gh.addEventListener('click',async function(){
+  if(busy)return;var m=(repoInput.value||'').trim().match(/^([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+)$/);if(!m){say('Enter a public repository as owner/repository.');return}
+  busy=true;scan=null;jsonBtn.disabled=true;mdBtn.disabled=true;results.hidden=true;progress.hidden=false;progress.value=0;var owner=m[1],name=m[2];
+  try{say('Checking public repository metadata…');var mr=await fetch('https://api.github.com/repos/'+owner+'/'+name,{headers:{Accept:'application/vnd.github+json'}});if(!mr.ok)throw Error('GitHub repository lookup failed (HTTP '+mr.status+'). Confirm it is public and the name is correct.');var meta=await mr.json(),branch=meta.default_branch;
+   var tr=await fetch('https://api.github.com/repos/'+owner+'/'+name+'/git/trees/'+encodeURIComponent(branch)+'?recursive=1',{headers:{Accept:'application/vnd.github+json'}});if(!tr.ok)throw Error('GitHub tree request failed (HTTP '+tr.status+'); public API rate limits may apply.');var tree=await tr.json();if(tree.truncated)throw Error('GitHub reports a truncated repository tree. No partial scan is presented as complete.');
+   var blobs=(tree.tree||[]).filter(function(x){return x.type==='blob'}),entries=blobs.slice(0,200),files=[],skipped=[],total=0;if(blobs.length>200)skipped.push({path:'[repository tree]',reason:'file count capped at 200 of '+blobs.length});
+   for(var i=0;i<entries.length;i++){var e=entries[i];if(e.size>MAX_FILE){skipped.push({path:e.path,reason:'over 64 MiB per-file limit'});continue}if(total+(e.size||0)>MAX_TOTAL){skipped.push({path:e.path,reason:'100 MiB cumulative scan limit reached'});continue}
+    var url='https://raw.githubusercontent.com/'+owner+'/'+name+'/'+encodeURIComponent(branch)+'/'+e.path.split('/').map(encodeURIComponent).join('/'),res=await fetch(url);if(!res.ok){skipped.push({path:e.path,reason:'raw file fetch HTTP '+res.status});continue}var blob=await res.blob(),out=await hashFile(blob,e.path);if(out.skip){skipped.push(out.skip);continue}files.push(out.item);total+=blob.size;progress.value=(i+1)/entries.length;say('Hashing public GitHub files '+(i+1)+' / '+entries.length+' · '+e.path)}
+   render({schema:'AES-BROWSER-SHA256-SCAN-1',generatedAt:new Date().toISOString(),source:'Public GitHub repository '+owner+'/'+name,repository:{owner:owner,name:name,defaultBranch:branch,htmlUrl:meta.html_url,commit:tree.sha},method:'GitHub public REST tree + raw file fetch + Web Crypto SHA-256 in visitor browser',uploaded:false,scanned:files.length,bytesHashed:total,files:files,skipped:skipped,limits:{maxFiles:200,maxFileBytes:MAX_FILE,maxTotalBytes:MAX_TOTAL}});say('Repository scan complete: '+files.length+' fingerprints, '+skipped.length+' skipped. No upload to AES.');
+  }catch(e){say('Repository scan stopped: '+(e&&e.message?e.message:String(e)))}finally{busy=false;progress.hidden=true}
+ });
+ function markdown(d){return ['# AES browser SHA-256 scan','', '- Generated: '+d.generatedAt,'- Source: '+d.source,'- Scanned: '+d.scanned,'- Bytes hashed: '+d.bytesHashed,'- Method: '+d.method,'- Uploaded: no','- Hashes do not prove authorship, provenance, malware-free status, semantic integrity, or restore capability.','','## Fingerprints','','| Path | Size (bytes) | SHA-256 |','|---|---:|---|'].concat(d.files.map(function(f){return '| '+f.path+' | '+f.size+' | '+f.sha256+' |'}),['','## Skipped / exceptions',''],d.skipped.map(function(x){return '- '+x.path+': '+x.reason}),['','## Limits','',JSON.stringify(d.limits,null,2),'']).join('\n')}
+ jsonBtn.addEventListener('click',function(){if(scan)download('aes-sha256-scan.json',JSON.stringify(scan,null,2),'application/json')});mdBtn.addEventListener('click',function(){if(scan)download('aes-sha256-scan.md',markdown(scan),'text/markdown;charset=utf-8')});
 })();
 
 /* SaaS capability filter — status only, no readiness score */
