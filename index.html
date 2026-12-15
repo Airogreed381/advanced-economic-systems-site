@@ -754,7 +754,7 @@
               <div class="field"><label for="aScripts">Scripts</label><input id="aScripts" type="number" min="0" step="1" value="30984"></div>
               <div class="field"><label for="aDbs">Databases</label><input id="aDbs" type="number" min="0" step="1" value="466"></div>
               <div class="field"><label for="aSize">Size (GB)</label><input id="aSize" type="number" min="0" step="0.01" value="15.03"></div>
-              <div class="field"><label for="aServices">Local health endpoints / entered</label><input id="aServices" type="number" min="0" step="1" value="9"></div>
+              <div class="field"><label for="aServices">Local health endpoints (9 AES services + FAIOE)</label><input id="aServices" type="number" min="0" step="1" value="10"></div>
               <div class="field"><label for="aStorage">Peak storage used %</label><input id="aStorage" type="number" min="0" max="100" step="1" value="98"></div>
               <div class="field"><label for="aHosts">Hosts / devices</label><input id="aHosts" type="number" min="0" step="1" value="1"></div>
               <div class="field wide"><label for="aBackup">Redundant, restore-tested backup</label><select id="aBackup"><option value="unconfirmed" selected>Not yet confirmed</option><option value="verified">Yes — verified</option><option value="none">No</option></select></div>
@@ -1896,7 +1896,7 @@ var BOTS=[
       name+' needs verification and resilience work on the numbers entered here before anyone should rely on it — triage from self-reported inputs, not independent verification. Start with the ranked actions, in order.';
     document.getElementById('auditVerdict').textContent=verdict;
     var kpis=[
-      [files?(coverage*100).toFixed(1)+'%':'—','hash coverage'],
+      [files?(coverage*100).toFixed(4)+'%':'—','hash coverage'],
       [files?fmt(Math.max(files-hashed,0)):'—','files not yet hashed'],
       [files?(scripts/files*100).toFixed(1)+'%':'—','of files are scripts'],
       [services?fmt(files/services):'—','files per entered service']
